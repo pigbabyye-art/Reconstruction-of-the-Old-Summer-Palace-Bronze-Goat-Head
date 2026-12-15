@@ -1,0 +1,37 @@
+[
+  {
+    "uri": "06_网页/index.html",
+    "version": "159.0.8154.59",
+    "stats": "WebGL 2　 /　12 部件　 /　449,940 三角形",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+    "readyMs": 1260,
+    "error": 0,
+    "snapshots": {
+      "320": "328767bde72b0e015171adbcf1b37eb75e9a058359870b7a222411cb330236d5",
+      "390": "2e9011182c074b8ce17e886ae0d398028da54aa1f5dbcff540cf218ac1e71fbd",
+      "834": "aea4b566a50c4080c646be1649899abe154dcfe5e95ed2972f27beddf2b812b6",
+      "A": "e9cc6655da607b7e652955675ca172afc228f541e004fe3f474fecb8e2ccd242",
+      "A0": "98babb6be4f6f1a72bd530fa5617fc7b4e46b212d797061144004546011e109e",
+      "B": "0d39e8cf63f3f9d4aeed9bd695352df61ff8810d0b3e51ba8d1ba3a1dcb55c85",
+      "Head": "3188733d94813f277606f354d8726b20af4c70482985c7e7ec5166e49dbd7fc6",
+      "Base": "56f6056eaa3fce977d2bd4ec5681ea0cef94ff1a0ac8f75c3420ed8dcd58caed",
+      "Base0": "fa58f2dd822a70e15f80005ec720a3c2b564135c538fdf30108009806b0fe50e",
+      "About": "99216767ccdbb60c1754fa75302f4365951b16f868aab6a3a8d096ec5a43c446",
+      "Horns": "c11954fd5763622437d5271ddec6b3b53a5a15197791ac5f01a65f7716089479"
+    }
+  },
+  {
+    "uri": "07_交付/未羊坐像_离线演示.html",
+    "version": "159.0.8154.59",
+    "stats": "WebGL 2　 /　12 部件　 /　449,940 三角形",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+    "readyMs": 1378,
+    "error": 0,
+    "snapshots": {
+      "A": "e9cc6655da607b7e652955675ca172afc228f541e004fe3f474fecb8e2ccd242",
+      "A0": "d9a716c2ae6257b7e74d741166e557e937a84f7adb8f3d5b5d45a5a098b2dac7",
+      "B": "145177857ceb8f3fba93a44dde6af6d3b2db7be16f729923b84e3119f0ca4589",
+      "Head": "6904309c667838402980b36af8845a5ad0339a76a0e2cea9f4f17432854ccc66"
+    }
+  }
+]

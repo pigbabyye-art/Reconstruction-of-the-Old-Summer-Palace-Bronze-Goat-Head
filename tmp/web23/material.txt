@@ -1,0 +1,12 @@
+  gl.uniform1i(paint.ortho,s.ortho||s.demo);
+  gl.uniform3fv(paint.viewDir,unit(sub(eye,s.focus)));
+  gl.uniform1i(paint.pigment,1);gl.uniform1i(paint.relief,2);gl.uniform1i(paint.surfaceData,3);gl.uniform1i(paint.ambientData,4);
+  function material(m){
+   const mat=m.finishes?m.finishes[(s.textured?0:2)+(s.copper?1:0)]:m;
+   for(let k=0;k<4;k++)bind(k,mat.maps?.[k]??-1);
+   gl.uniform1i(paint.mapped,mat.maps?.some(i=>i>=0)?1:0);
+   gl.uniform3fv(paint.base,mat.color);
+   gl.uniform1f(paint.reliefScale,mat.normal??1);gl.uniform1f(paint.aoPower,mat.occlusion??1);
+   gl.uniform1f(paint.roughness,mat.rough);gl.uniform1f(paint.metallic,mat.metal);
+   gl.uniform1f(paint.highlight,s.selected===m.id?.46:0);
+  }

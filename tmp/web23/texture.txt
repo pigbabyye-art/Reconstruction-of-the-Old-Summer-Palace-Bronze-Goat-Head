@@ -1,0 +1,48 @@
+ const aniso=gl.getExtension('EXT_texture_filter_anisotropic');
+ function texture(image,srgb=false){
+  const handle=gl.createTexture();
+  gl.bindTexture(gl.TEXTURE_2D,handle);
+  if(image instanceof Uint8Array){
+   gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,image);
+  }else{
+   gl.texImage2D(gl.TEXTURE_2D,0,srgb?gl.SRGB8_ALPHA8:gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,image);
+  }
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+  if(aniso)gl.texParameterf(gl.TEXTURE_2D,aniso.TEXTURE_MAX_ANISOTROPY_EXT,min(4,gl.getParameter(aniso.MAX_TEXTURE_MAX_ANISOTROPY_EXT)));
+  gl.generateMipmap(gl.TEXTURE_2D);
+  if(gl.getError()!==gl.NO_ERROR)throw Error('贴图上传失败，请检查图形内存。');
+  return handle;
+ }
+ gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,gl.NONE);
+ // glTF UVs and embedded PNG bytes both start at top left. Do not invert either one.
+ gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+ const white=texture(new Uint8Array([255,255,255,255])),smooth=texture(new Uint8Array([128,128,255,255]));
+ const colors=new Set(model.geometries.flatMap(m=>m.finishes.map(f=>f.maps[0])));
+ const textures=[];
+ for(const [i,blob] of model.images.entries()){
+  let image,url;
+  try{
+   if(window.createImageBitmap){
+    image=await createImageBitmap(blob,{colorSpaceConversion:'none',premultiplyAlpha:'none'});
+   }else{
+    url=URL.createObjectURL(blob);image=new Image();image.src=url;await image.decode();
+   }
+   textures.push(texture(image,colors.has(i)));
+   progress(i+1,model.images.length);
+  }finally{
+   image?.close?.();
+   if(url)URL.revokeObjectURL(url);
+  }
+ }
+ model.images.length=0;
+ const bound=[];
+ function bind(slot,id){
+  const handle=textures[id]||(slot===1?smooth:white);
+  if(bound[slot]===handle)return;
+  gl.activeTexture(gl.TEXTURE1+slot);
+  gl.bindTexture(gl.TEXTURE_2D,handle);
+  bound[slot]=handle;
+ }
