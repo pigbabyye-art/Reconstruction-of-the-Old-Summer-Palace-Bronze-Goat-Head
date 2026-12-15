@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="640" viewBox="0 0 800 640">
+<title>海晏堂未羊坐像与小座｜仰视复原设计图</title>
+<desc>以单体小座下沿为观察起点。绕横轴翻转，图上为前、图右为像自身左侧。上下板缘的平面外形及间距均为推定。红褐虚线和淡斜纹标示缺少直接史料的底面，未标注孔槽或安装痕迹。没有画出被座板遮挡的部位。</desc>
+<defs>
+ <linearGradient id="stone" x1="0" y1=".9" x2=".85" y2=".1"><stop stop-color="#9fb7b0"/><stop offset=".57" stop-color="#d2dcd3"/><stop offset="1" stop-color="#eef0e5"/></linearGradient>
+ <pattern id="uncertain" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)"><path d="M0 0V13" stroke="#b65534" stroke-width="1.7" opacity=".19"/></pattern>
+ <style>
+  .ink{fill:none;stroke:#244644;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round}
+  .line{fill:none;stroke:#244644;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+  .inferred{fill:none;stroke:#b65534;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:10 8}
+ </style>
+</defs>
+<g id="top-slab-overhang">
+ <path d="M65 50H735V590H65Z" fill="url(#stone)"/>
+ <path d="M65 50H735V590H65Z" class="ink"/>
+</g>
+<g id="lower-slab-underside">
+ <path d="M75 60H725V580H75Z" fill="#f3efe3"/>
+ <path d="M75 60H725V580H75Z" fill="url(#uncertain)"/>
+ <path d="M75 60H725V580H75Z" class="inferred"/>
+</g>
+</svg>

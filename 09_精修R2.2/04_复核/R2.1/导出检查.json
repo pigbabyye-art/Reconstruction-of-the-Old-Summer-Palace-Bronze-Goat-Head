@@ -1,0 +1,23 @@
+{
+  "meshes": 39,
+  "verticesGLB": 225236,
+  "triangles": 449940,
+  "A": "1fa7e0a15908d1dee316343b4b38a4b109a5ade2fb58251632bc4663914afa10",
+  "B": "947850a542158296098b8dde2d9a8173532f1ac41b8718e887c41662b280df79",
+  "changed_materials": [
+    "R06_inner_facing",
+    "R06_outer_facing",
+    "R07_L_draped_sleeve",
+    "R07_L_palm_fingers",
+    "R07_L_thumb",
+    "R07_L_turned_cuff",
+    "R07_R_draped_sleeve",
+    "R07_R_palm_fingers",
+    "R07_R_thumb",
+    "R07_R_turned_cuff",
+    "R09_seated_drapery"
+  ],
+  "identical_geometry": true,
+  "probe_and_final_horns_equal": true,
+  "webgl_bytes_match": true
+}

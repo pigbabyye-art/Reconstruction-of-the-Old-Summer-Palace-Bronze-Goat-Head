@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 402" width="870" height="402"><title>D05 · 小座剖面与转角｜复原设计图 · R2.0</title><desc>分区放大。各图格为设计约定。标注指示设计部位，背侧与内部为推定。</desc><path d="M435 10V392" stroke="#ccd6ce" stroke-dasharray="5 6"/><g id="section"><defs><pattern id="cut" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(35)"><path d="M0 0V9" stroke="#64837c" stroke-width="1.3"/></pattern></defs>
+<g stroke="#254844" stroke-width="2.4" fill="#d5e0d8">
+<path d="M94 53H363V109H128Q94 102 94 77Z"/>
+<path d="M128 109Q187 196 128 272H363V109Z"/>
+<path d="M110 272H363V325H110Z"/></g>
+<path d="M94 53H356V325H110V272H128Q187 196 128 109Q94 102 94 77Z" fill="url(#cut)"/>
+<path d="M94 77H365M110 288H363M28 53H94M28 109H128M28 272H110M28 325H110M41 53V325" fill="none" stroke="#435e59" stroke-width="1.5"/>
+<path d="M364 50V131L353 145L374 160L354 175L364 187V330" fill="none" stroke="#244644" stroke-width="2.7"/>
+<g text-anchor="middle" font-size="18" fill="#173b39" font-family="PingFang SC,sans-serif"><text x="69" y="87">35</text><text x="75" y="198">102</text><text x="73" y="304">33</text><text x="221" y="378">局部竖剖　／　缘口向左</text>
+<text x="661" y="378">俯视转角　／　虚线示下层</text></g></g>
+<g id="corner" transform="translate(512 53)"><path fill="#dce4da" stroke="#244644" stroke-width="3" d="M0 270V0H290V270" /><g stroke="#ab5034" stroke-width="2" fill="none" stroke-dasharray="9 6">
+<path d="M30 270V30H290M63 270V63H290M117 270V117H290"/></g><g font-size="20" fill="#703e28" font-family="PingFang SC,sans-serif"><text x="129" y="24">10　下板</text><text x="129" y="56">21　腰端</text><text x="129" y="108">≈ 39　腰中</text></g><path stroke-width="1.4" stroke="#244644" fill="none" d="M0 165H117M0 156V174M117 156V174"/></g></svg>

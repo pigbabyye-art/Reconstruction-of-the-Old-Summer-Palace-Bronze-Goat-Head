@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "06_网页/index.html",
+    "version": "159.0.8154.59",
+    "stats": "WebGL 2　 /　12 部件　 /　449,940 三角形",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+    "readyMs": 159,
+    "elapsedMs": 2501,
+    "frames": 150,
+    "rafHz": 60,
+    "error": 0
+  },
+  {
+    "uri": "07_交付/未羊坐像_离线演示.html",
+    "version": "159.0.8154.59",
+    "stats": "WebGL 2　 /　12 部件　 /　449,940 三角形",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+    "readyMs": 165,
+    "elapsedMs": 2500,
+    "frames": 150,
+    "rafHz": 60,
+    "error": 0
+  }
+]
