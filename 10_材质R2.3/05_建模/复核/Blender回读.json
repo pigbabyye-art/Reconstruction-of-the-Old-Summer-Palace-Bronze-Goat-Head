@@ -1,0 +1,51 @@
+{
+  "studio": {
+    "meshes": 39,
+    "triangles": 449940,
+    "usedImages": [
+      "Head_BaseColor.png",
+      "Head_Normal.png",
+      "Head_ORM.png",
+      "Plinth_BaseColor.png",
+      "Plinth_Normal.png",
+      "Plinth_ORM.png",
+      "Robe_BaseColor.png",
+      "Robe_Normal.png",
+      "Robe_ORM.png"
+    ],
+    "allPBRInputsLinked": true,
+    "packedPngFiles": 12
+  },
+  "A": {
+    "meshes": 39,
+    "triangles": 449940,
+    "usedImages": [
+      "Head_BaseColor",
+      "Head_Normal",
+      "Head_ORM",
+      "Plinth_BaseColor",
+      "Plinth_Normal",
+      "Plinth_ORM",
+      "Robe_BaseColor",
+      "Robe_Normal",
+      "Robe_ORM"
+    ],
+    "allPBRInputsLinked": true
+  },
+  "B": {
+    "meshes": 39,
+    "triangles": 449940,
+    "usedImages": [
+      "Head_BaseColor",
+      "Head_Normal",
+      "Head_ORM",
+      "Plinth_BaseColor",
+      "Plinth_Normal",
+      "Plinth_ORM",
+      "RobeCu_BaseColor",
+      "RobeCu_Normal",
+      "RobeCu_ORM"
+    ],
+    "allPBRInputsLinked": true
+  }
+}

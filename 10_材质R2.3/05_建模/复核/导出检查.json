@@ -1,0 +1,105 @@
+{
+  "meshes": 39,
+  "triangles": 449940,
+  "originalVertices": 225236,
+  "verticesGLB": 275121,
+  "geometryAndNormalsEqualToR22PerTriangle": true,
+  "identicalABGeometry": true,
+  "textureWidth": 2048,
+  "textureHeight": 2048,
+  "tangentFrames": "unit and orthogonal within 0.001",
+  "zeroAreaUV": 0,
+  "sourceR22": "358867ebdc4d85401f1d86f547289be0adab8556621408aa2ce1a3abd68c92ab",
+  "variants": {
+    "A": {
+      "file": "未羊坐像_A.glb",
+      "sha256": "20b2a79a851368c46c9d8860c9c250135f47c7ee26fee027bd8f4907efd85311",
+      "bytes": 39752364,
+      "expandedPositionNormal": "b0822ff9150a93489dd887e2331fe12ed7c486322d98f893a41541e92727244b",
+      "allMeshBytes": "a0e0e7e65bc3d5cf8b925be78d2859ddcaa9579fdacb37fc90d10bb485a11e6f",
+      "embeddedTextures": [
+        [
+          "Head_BaseColor",
+          "5aec71deea642b8913412e807e1758e203a97e88feec81d806b08f655f27c833"
+        ],
+        [
+          "Head_ORM",
+          "547caf34b540be310bf2dcaa6808cf3fcb818ea8b37fe78622a22b1a106cfb3d"
+        ],
+        [
+          "Head_Normal",
+          "31f055077f43d25092ad3effc39b7a69e2544490b45a82d7a56b260e963348a7"
+        ],
+        [
+          "Robe_BaseColor",
+          "149df6a8b8bb02c9ecd8918a743a3bc5733d92bedb347e845a2eddb51e7381f9"
+        ],
+        [
+          "Robe_ORM",
+          "6294b9f1bd657e718378e05e8dffd1897feeac07e7d6aba771f83e8cca3fdcfc"
+        ],
+        [
+          "Robe_Normal",
+          "95825bef40fdac3be2db9783db06e48bd901cd173d1a329dadd46b941019f20b"
+        ],
+        [
+          "Plinth_BaseColor",
+          "75f3e40b161333a472a3f41c004b1a50f3d61eaa71d2bb0d72c85bbc5cd49d8c"
+        ],
+        [
+          "Plinth_ORM",
+          "3cebbee3773d2bc5c8e1b870cd9a244daec3c71fd4cd2e2f09dec10839713311"
+        ],
+        [
+          "Plinth_Normal",
+          "25ccb04619ddebed748d3a1bc06715c7c09902601219aa54e759247f50021022"
+        ]
+      ]
+    },
+    "B": {
+      "file": "未羊坐像_B.glb",
+      "sha256": "cc27c2a79b7cc7790d9ce9a975928a12567d69e7cbfb4811b6d9b46afd105b5a",
+      "bytes": 39466556,
+      "expandedPositionNormal": "b0822ff9150a93489dd887e2331fe12ed7c486322d98f893a41541e92727244b",
+      "allMeshBytes": "a0e0e7e65bc3d5cf8b925be78d2859ddcaa9579fdacb37fc90d10bb485a11e6f",
+      "embeddedTextures": [
+        [
+          "Head_BaseColor",
+          "5aec71deea642b8913412e807e1758e203a97e88feec81d806b08f655f27c833"
+        ],
+        [
+          "Head_ORM",
+          "547caf34b540be310bf2dcaa6808cf3fcb818ea8b37fe78622a22b1a106cfb3d"
+        ],
+        [
+          "Head_Normal",
+          "31f055077f43d25092ad3effc39b7a69e2544490b45a82d7a56b260e963348a7"
+        ],
+        [
+          "RobeCu_BaseColor",
+          "dcaf7cea41cdd9cbd47d8c3709bc2c98dd79a588ba13346db378574485680ad0"
+        ],
+        [
+          "RobeCu_ORM",
+          "ca651097ecbd572942f72dd4c180bfa717c7d6d513f77a12fdc9fc56f6effbb7"
+        ],
+        [
+          "RobeCu_Normal",
+          "2f3625cb8bf49964ee7eb4d40b2cc7c7d0d70552946f3364ee76d66370dd4cbf"
+        ],
+        [
+          "Plinth_BaseColor",
+          "75f3e40b161333a472a3f41c004b1a50f3d61eaa71d2bb0d72c85bbc5cd49d8c"
+        ],
+        [
+          "Plinth_ORM",
+          "3cebbee3773d2bc5c8e1b870cd9a244daec3c71fd4cd2e2f09dec10839713311"
+        ],
+        [
+          "Plinth_Normal",
+          "25ccb04619ddebed748d3a1bc06715c7c09902601219aa54e759247f50021022"
+        ]
+      ]
+    }
+  }
+}
