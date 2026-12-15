@@ -1,0 +1,13 @@
+﻿部件,名称,R2.0图号,证据表部位,建模模块,A材质,B材质,三角形,网格列表,图面约束,推定,来源编号
+R01,额面与颊部,M01–04 D02,H01 H03,head.py,同铜首,同铜首,31308,R01_Chisel_L0 R01_Chisel_L1 R01_Chisel_L10 R01_Chisel_L2 R01_Chisel_L3 R01_Chisel_L4 R01_Chisel_L5 R01_Chisel_L6 R01_Chisel_L7 R01_Chisel_L8 R01_Chisel_L9 R01_Chisel_R0 R01_Chisel_R1 R01_Chisel_R10 R01_Chisel_R2 R01_Chisel_R3 R01_Chisel_R4 R01_Chisel_R5 R01_Chisel_R6 R01_Chisel_R7 R01_Chisel_R8 R01_Chisel_R9 R01_Eye_L R01_Eye_R R01_Face R01_Iris_L R01_Iris_R R01_Lid_lowerL R01_Lid_lowerR R01_Lid_upperL R01_Lid_upperR R01_Lidline_lowerL R01_Lidline_lowerR R01_Lidline_upperL R01_Lidline_upperR,额鼻走势、可见眶缘,正面宽度、另一眼和后脑,M1 Q1 Q2 V01 V02
+R02,双角,M01–04 D01,H02,horns.py,同铜首,同铜首,12408,R02_Horn_Left R02_Horn_Right,两道尖角的画面走势,前后错开、角根椭圆和尖端粗细,M1 Q1 V01 V02
+R03,两耳,M01–04 D01,H03,head.py,同铜首,同铜首,13008,R03_Concha_L R03_Concha_R R03_Helix_L-1 R03_Helix_L1 R03_Helix_R-1 R03_Helix_R1 R03_Pinna_L R03_Pinna_R,近耳下垂、远耳横向投影,耳背、厚度、左右展开范围,Q1 Q2 V02
+R04,口鼻,M01–04 D02,H04,head.py,同铜首,同铜首,7200,R04_Alar_L R04_Alar_R R04_Lip_L R04_Lip_R R04_Mouth_L R04_Mouth_R R04_Naris_L R04_Naris_R R04_Philtrum,前伸与唇缝走向,鼻孔对称、口部体量,Q1 S01 S10 T09 V01 V02
+R05,颈部,M01–04 D03 D06,H05 H06,head.py,铜,铜,13116,R05_Neck,颈部外廓和横线方向,后颈和领口内接触范围,Q1 Q3 Q4 S01 S05 S10 T07 V02
+R06,躯干和领口,M01–05 D03 D06,B02 B05,robe.py,石,铜,3416,R06_inner_facing R06_outer_facing,袍服叠领和宽袖,后领弧、背部体量,M2 M4 Q4 S01 S04 S07 S08 T05 U8 V02 V07
+R07,袖口与双掌,M01–05 D04 D06,B02 B03 B05,arms.py,石,铜,80488,R07_L_draped_sleeve R07_L_palm_fingers R07_L_thumb R07_L_turned_cuff R07_R_draped_sleeve R07_R_palm_fingers R07_R_thumb R07_R_turned_cuff,高低手及交叠关系,腕厚、指节和手心,M1 M2 M4 Q4 S01 S04 S07 S08 T05 U8 V02 V07
+R08,斜向持物,M01–04 D04,B04,arms.py,中性,中性,1824,R08_unidentified_held_object,长条投影和倾向,截面、厚度和末端形状,M1 M2 M3 T11 T12 V02
+R09,衣下体量和下摆,M01–05 D04,B01 B02,robe.py,石,铜,54144,R09_seated_drapery,两侧衣隆高差,膝盖位置、衣下和后摆,M1 M2 S01 S08 T05 V02 V07
+R10,座面与上板,M01–04 D05,C01 C03,plinth.py,石,石,1404,R10_Top,上沿与近角,宽670深540厚35格,P01 S01 S08 T08 U3 U9 V01 V02
+R11,束腰,M01–04 D05,C01 C04,plinth.py,石,石,2364,R11_Cove,中部凹入趋势,截面、四边连续转角,P01 S01 U3 V01 V02
+R12,底板,M01–04 D05,C01 C02 C04,plinth.py,石,石,828,R12_Foot,下板外沿,650乘520格，厚33格,P01 P02 S01 U3 U7 V01 V02 V10
