@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>海晏堂未羊坐像　|　R2.0 与 R2.1 精修对照</title>
+<style>
+@page{size:1500px 1000px;margin:0}
+*{box-sizing:border-box}body{margin:0;color:#163e3a;background:#e0e4de;font-family:"PingFang SC",sans-serif}
+section{width:1500px;height:1000px;background:#faf8f0;padding:34px 48px;position:relative;break-after:page;margin:auto}
+section:last-child{break-after:auto}
+header,footer{display:flex;align-items:center}header{padding:0 0 19px;border-bottom:1.5px solid #1c4a43}
+strong{color:#a44122;font:600 31px Georgia;padding-right:21px;border-right:1px solid #c1c8bb;line-height:31px}h1{margin:0 0 0 21px;font:600 39px "Songti SC",serif;letter-spacing:2px}
+i,em{margin-left:auto;font:500 18px "PingFang SC";color:#516965}
+footer{position:absolute;bottom:27px;left:48px;right:48px;border-top:1px solid #9fafa2;padding-top:17px;color:#586d69;font-size:17px}
+.body{display:grid;height:662px;grid-template-columns:1fr var(--im) var(--im);align-items:center;gap:17px}
+figure{margin:0}figcaption{font:20px Georgia;color:#516965;display:flex;align-items:center;gap:14px;height:52px}b{font:600 21px "PingFang SC"}figure:last-child figcaption,.notes div:nth-child(2) b{color:#a44122}figure img{display:block;width:100%}
+aside{max-width:100%;align-items:center;display:grid;gap:14px;justify-items:center}
+.ref{width:100%;text-align:center}a{color:#8c381c;text-underline-offset:5px}aside a{display:grid;place-items:center;height:248px;background:#f1efe4;padding:5px}
+.ref span{display:block;font-size:16px;margin-top:7px;color:#4a655e}.clip{position:relative;overflow:hidden;height:min(230px,250px / var(--ratio));max-width:100%}.clip img{display:block;position:absolute}
+.notes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:34px}.notes div{border-top:1px solid #9fafa2;padding:14px 0}.notes p{font-size:19px;line-height:1.63;color:#303e3b;margin:7px 0}
+.summary{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding-top:17px}
+.summary h2{font:600 27px "Songti SC";margin:15px 0 10px;letter-spacing:1px}.summary p{font-size:19px;line-height:1.57;color:#334b46;margin:9px 0 14px}.summary b{font-size:20px;color:#974124}
+table{font-size:19px;width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;margin:14px 0 19px}
+td,th{padding:10px 9px;text-align:right;border-bottom:1px solid #c6cfc1}tr th:first-child{text-align:left}thead th{background:#18453f;color:white;font-size:17px}td:nth-child(3),td:nth-child(5){background:#e7eadd}small{font-size:16px}
+@media screen{section{margin-bottom:25px}}
+</style><body>@@pages@@
+<section><header><strong>10</strong><h1>如何核对这九组图</h1><i>海晏堂　/　未羊坐像　　　精修记录　R2.1</i></header>
+<main class="summary"><div>
+<h2>图像、文字与复原图纸</h2>
+<p><b>清代图像</b>　故宫博物院藏<a href="https://www.dpm.org.cn/collection/paint/370850.html">《圆明园铜版画册·海晏堂西面》</a>，藏品号故00009172-10/20。图中大贝壳左侧，位于蛇、鸡之间的是未羊。对照栏取自书格第十图数字图 V02，按原文件坐标局部放大。</p>
+<p><b>材质和功能</b>　故宫博物院<a href="https://www.dpm.org.cn/lemmas/244051.html">《海晏堂大水法》</a>记述铜首、石身和口中喷水，支持 A 案。B 案仅替换身像材质，作为低置信对照保留。九组前后图都采用 A 案。</p>
+<p><b>证据独立性</b>　V01 与 V02 是同一图版的数字版本。M01 是斜视整理，M02 与 D01–D04 是据此展开的设计。具体神态、双角截面、各指屈伸与衣褶深浅没有第二个独立原像视角可以确认。</p>
+<h2>同一视角下仍有差异</h2>
+<p>按小座五个标志点估计正交视角，约为方位 −49°、俯角 10°。用该估计比较两角尖，原图横距 56.5、纵差 20 像素，精修版约 55.2 与 18.2。远耳同近耳的高差约 11 像素，原图约 28 像素。长物外端相对座角的横向差异约 91 像素，保留核准图的空间安排。</p>
+</div><div>
+<h2>模型轮廓与 R2.0 图纸的重合度</h2>
+<table><thead><tr><th>投影</th><th>整像 · 前</th><th>整像 · 后</th><th>头部 · 前</th><th>头部 · 后</th></tr></thead><tbody>@@stats@@</tbody></table>
+<p>将模型与图纸的轮廓交集面积除以并集面积。头部取自顶向下 0 至 263 格，俯仰视不分头部。正面和背面头部更接近图纸，两侧略降。此值只衡量外形投影，不能衡量神态或史实准确度。</p>
+<h2>画面与网格复核</h2>
+<p>每组重新打开两版 Blender 文件渲染，使用相同的正交相机、灯光、背景、曝光、采样和分辨率。眼部明暗随材质参数改变。没有重绘或局部拉伸渲染图。</p>
+<p>精修后为 12 组、39 个网格、449,940 个三角形。逐件检查没有检出非流形边、绕序错误、极小面或自交候选。掌指与衣面及持物之间保留嵌合，适合分件展示。</p>
+</div></main><footer>复核文件　/　04_复核 · 九组对照、斜视校点　　05_建模 · 复核、部件映射表<em>史料与检验　　10 / 10</em></footer></section>
+</body></html>
