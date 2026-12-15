@@ -1,0 +1,46 @@
+{
+  "browser": "159.0.8154.59",
+  "sha256": [
+    "20b2a79a851368c46c9d8860c9c250135f47c7ee26fee027bd8f4907efd85311",
+    "cc27c2a79b7cc7790d9ce9a975928a12567d69e7cbfb4811b6d9b46afd105b5a"
+  ],
+  "ok": true,
+  "results": [
+    {
+      "uri": "06_网页/index.html",
+      "stats": "WebGL 2　 /　12 部件　 /　449,940 三角形",
+      "screenshots": {
+        "A_head": "ef8e8bbfcb91b216ed27c3f3e4c39f0bf0f65524edbb6f5006633ee4d1a5ccb9",
+        "A_robe": "de28ab6b1f8abd821863dba3f723120d465cc0f9a7bc422ba7bacc85919171a2",
+        "A_base": "b119c86bcac55d5ab66a8eaeabeb1be390960d916f56fd451a7b450183964c49",
+        "B_head": "ef8e8bbfcb91b216ed27c3f3e4c39f0bf0f65524edbb6f5006633ee4d1a5ccb9",
+        "B_robe": "6ff1ce7dd3edac3d4ea6e6e1950fb0b4f99556fcef58362e6d17b5d521030209",
+        "B_base": "b119c86bcac55d5ab66a8eaeabeb1be390960d916f56fd451a7b450183964c49",
+        "mapped_head": "689233daab28934e1304e6f8645cd9a24f7a5db635709a4fd3619090f41e2b11",
+        "legacy_head": "5a1ab4c80b90c232fa8958dcd9b94b1d71a0a2b9d1e50d6086e5d5d8abee87b2",
+        "restored_head": "689233daab28934e1304e6f8645cd9a24f7a5db635709a4fd3619090f41e2b11",
+        "mapped_base": "99c626f0108ff6bf6ec182f375e87bcd63969bf196233f8f5fbb822463a0ad00",
+        "legacy_base": "b64222e2886c016f36323300f00ff25ac040c5f55a0192a2cbd56872eda50588",
+        "restored_base": "99c626f0108ff6bf6ec182f375e87bcd63969bf196233f8f5fbb822463a0ad00"
+      }
+    },
+    {
+      "uri": "07_交付/未羊坐像_离线演示.html",
+      "stats": "WebGL 2　 /　12 部件　 /　449,940 三角形",
+      "screenshots": {
+        "A_head": "ef8e8bbfcb91b216ed27c3f3e4c39f0bf0f65524edbb6f5006633ee4d1a5ccb9",
+        "A_robe": "de28ab6b1f8abd821863dba3f723120d465cc0f9a7bc422ba7bacc85919171a2",
+        "A_base": "b119c86bcac55d5ab66a8eaeabeb1be390960d916f56fd451a7b450183964c49",
+        "B_head": "ef8e8bbfcb91b216ed27c3f3e4c39f0bf0f65524edbb6f5006633ee4d1a5ccb9",
+        "B_robe": "6ff1ce7dd3edac3d4ea6e6e1950fb0b4f99556fcef58362e6d17b5d521030209",
+        "B_base": "b119c86bcac55d5ab66a8eaeabeb1be390960d916f56fd451a7b450183964c49",
+        "mapped_head": "689233daab28934e1304e6f8645cd9a24f7a5db635709a4fd3619090f41e2b11",
+        "legacy_head": "5a1ab4c80b90c232fa8958dcd9b94b1d71a0a2b9d1e50d6086e5d5d8abee87b2",
+        "restored_head": "689233daab28934e1304e6f8645cd9a24f7a5db635709a4fd3619090f41e2b11",
+        "mapped_base": "99c626f0108ff6bf6ec182f375e87bcd63969bf196233f8f5fbb822463a0ad00",
+        "legacy_base": "b64222e2886c016f36323300f00ff25ac040c5f55a0192a2cbd56872eda50588",
+        "restored_base": "99c626f0108ff6bf6ec182f375e87bcd63969bf196233f8f5fbb822463a0ad00"
+      }
+    }
+  ]
+}
