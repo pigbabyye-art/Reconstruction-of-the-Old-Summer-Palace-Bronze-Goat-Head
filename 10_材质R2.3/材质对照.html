@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>未羊坐像 ｜ 红铜与汉白玉 · 材质对照</title>
+<style>
+:root{--ink:#1a3334;--muted:#526365;--ivory:#f8f6ef;--copper:#944c32;--sep:#cdc7bb;--serif:'Songti SC','STSong','Noto Serif CJK SC',serif}
+*{box-sizing:border-box}body{background:#eceae3;margin:0;font:15px/1.65 'PingFang SC','Microsoft YaHei',sans-serif;color:var(--ink)}
+header{display:flex;background:#122b2c;color:#f9edda;align-items:center;padding:14px 4.4%;gap:16px;justify-content:space-between}header b{font:600 21px var(--serif);letter-spacing:.11em}header a{color:#f1cfac;text-decoration:none;font-size:14px}main{max-width:1500px;width:95%;margin:22px auto 45px}nav{display:flex;gap:8px;margin:14px 0;align-items:center;flex-wrap:wrap}button,select{border:1px solid var(--sep);background:var(--ivory);color:var(--ink);font:inherit;border-radius:5px;padding:7px 15px;cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--ink);color:var(--ivory)}nav a{color:var(--muted);margin-left:9px;font-size:14px}
+article{padding:24px 32px 21px;background:var(--ivory);border-top:4px solid var(--ink)}
+h1{font:600 32px/1.28 var(--serif);margin:0;letter-spacing:.06em}.head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}.head small{font:500 14px/1.4 sans-serif;letter-spacing:.16em;color:var(--muted)}.key{color:var(--copper);font:normal 19px Georgia;letter-spacing:.04em;margin-right:14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:17px 0 12px;position:relative}.half{min-width:0;position:relative}.half img{display:block;width:100%;height:auto}.half .tag{background:#2a3e42e8;color:white;position:absolute;left:14px;top:14px;padding:5px 13px;border-radius:3px;letter-spacing:.08em;font-size:15px}.half:nth-child(2) .tag{background:#743d29ec;color:#fff4e4}
+article p{margin:0;font-size:16px;color:#3f5251}#line{display:none}.slide .half+.half{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x))}.slide .half:nth-child(2) .tag{left:auto;right:14px}
+.pair.slide{display:block;max-width:var(--width);margin-left:auto;margin-right:auto;--x:50%}.slide #line{display:block;position:absolute;top:0;left:var(--x);height:100%;width:2px;background:#ffeecc;pointer-events:none}.slide #line:after{content:'↔';position:absolute;background:#ffeecc;color:#173939;line-height:35px;font-size:23px;text-align:center;width:36px;top:50%;left:-17px;border-radius:50%}
+#range{appearance:none;position:absolute;inset:0;cursor:ew-resize;opacity:0;width:100%;height:100%;margin:0}#range::-webkit-slider-thumb{appearance:none;width:1px;height:1px}
+.bottom{margin-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px}a{color:#74412f;text-underline-offset:4px}
+.evidence{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.evidence section{padding:21px 28px;background:#f8f6ef}.evidence p{margin:10px 0 0}.evidence h2{font:600 22px/1.5 var(--serif);margin:0}.evidence span{font-size:14px;color:var(--muted)}
+@media(max-width:690px){main{width:95%}article{padding:16px 12px}.evidence{grid-template-columns:1fr}nav{gap:5px}button,select{font-size:13px;padding:7px 10px}.head small{font-size:11px}.half .tag{position:static;font-size:11px;display:block;background:#2a3e42;border-radius:0;padding:4px 5px}.slide .half .tag{position:absolute;top:7px;left:7px}.slide .half+.half .tag{left:auto;right:7px}.pair{gap:6px}article p{font-size:14px}h1{font-size:23px}header b{font-size:16px}header a{font-size:12px}.key{font-size:16px;margin-right:8px}nav a{font-size:13px}}
+</style></head>
+<body>
+<header><b>海晏堂 · 未羊坐像</b><a href="07_交付/未羊坐像_离线演示.html">打开可旋转的三维模型 ↗</a></header>
+<main><nav><button id="prev" aria-label="上一张">←</button><select id="views" aria-label="选择机位"></select><button id="next" aria-label="下一张">→</button><button id="pairMode" aria-pressed="true">并排看</button><button id="slideMode" aria-pressed="false">拖动对照</button><a id="fullOld" target="_blank">原版大图</a><a id="fullNew" target="_blank">贴图大图</a></nav>
+<article id="board"><div class="head"><h1><span class="key" id="serial"></span><span id="name"></span></h1><small>圆明园 · 海晏堂未羊 　/　 同机位材质对照</small></div>
+<div class="pair" id="images"><div class="half"><img id="before" alt="R2.2 原材质"><span class="tag">R2.2　原材质</span></div><div class="half"><img id="after" alt="R2.3 物理材质"><span class="tag">R2.3　精修贴图</span></div><div id="line"></div><input id="range" type="range" min="0" max="100" value="50" aria-label="两图分界" hidden></div><p id="caption"></p>
+</article>
+<div class="bottom"><span id="how">用左右方向键切换机位。切到「拖动对照」可逐处核对轮廓。</span><span>16 组影像均锁定机位、曝光与灯光。采用铜首石身主案。</span></div>
+<div class="evidence">
+<section><h2>红铜 · 同组马首</h2><span>参考物有成分检测，未找到羊首本体报告。</span>
+<p><a href="https://zyk.bjhd.gov.cn/ywdt/hdyw/202012/t20201201_4436861.shtml">北大检测的公开摘要</a>记载马首含铜约 98%、铅约 1%，另含铁、锌。<a href="https://www.xinhuanet.com/politics/2019-11/16/c_1125238891.htm">眼周翻模</a>可见断续、圆润的线条。这里借鉴铸纹与光泽差异，羊首的颜色和毛流仍属推定。</p></section>
+<section><h2>汉白玉 · 同园石构件</h2><span>有石台记载，未找到未羊小座单独的检测报告。</span><p><a href="https://www.dpm.org.cn/lemmas/244051.html">故宫记述</a>铜首、石身和石台。<a href="https://fdcb.pku.edu.cn/yyww/wwxx/6b007979b7cf4d1497aea0a19117ad11.htm">海晏堂引水槽</a>也使用汉白玉。<a href="https://www.yuanmingyuanpark.cn/xs/ktsb/201012/t20101226_4171320.html">圆明园的保护研究</a>列同园汉白玉约含白云石 97%、方解石 2%，其余约 1%。小座据此模拟浅灰白细粒石质。</p></section>
+</div>
+<div class="bottom"><a href="01_考证/材料证据与推定.md">材料考证全文</a><a href="01_考证/参考文献.csv">14 条来源与定位</a><a href="05_建模/渲染/主案.png">铜首石身主案</a><a href="05_建模/渲染/铜身对照.png">铜身备选</a><a href="05_建模/复核/网格与贴图.csv">网格核对表</a></div>
+</main>
+<script>
+const views=[
+ ['01_整像斜视','整像斜视','红铜与浅灰白石材分开表现。两版共用相同的几何、机位和布光，身像与小座的石种均按类比推定。'],
+ ['02_羊首斜视','红铜羊首','参考同组马首的眼周翻模，在眉骨与面颊加入断续的浅凸纹。眼睑和口鼻保留较集中的反光。'],
+ ['03_羊首正面','双角与额面','额面细纹沿鼻梁延伸。角面采用较缓的明暗变化，轮廓与双角张角沿用上一版。'],
+ ['04_口鼻侧视','口鼻侧视','鼻端的表面起伏较轻。鼻孔和唇缝由同一组铜色向暗部过渡。'],
+ ['05_双耳俯视','双耳俯视','耳缘与耳窝分配不同的粗糙度，耳根接缝以软阴影衔接。'],
+ ['06_持物斜视','宽袖与持物','石身延续细粒云纹。长条持物缺乏定材依据，继续采用中性暖色，不另加木纹或金属錾饰。'],
+ ['07_高掌近景','指节与袖口','石质的微小明暗延续到手指与袖口，凹处反射较弱，指间关系保持不变。'],
+ ['08_持物俯视','持物与手掌','俯视核对手背和袖沿的石质连续性。持物的外形、方向及握持点沿用 R2.2。'],
+ ['09_反侧羊首','反侧羊首','从另一侧观察铜色由凸面向眼窝、角根的过渡。毛纹走向和磨光强弱属于复原选择。'],
+ ['10_整像正面','整像正面','主案统一两袖、手掌和长袍的石质。小座略沉，额面与鼻梁保持红铜的暖色反光。'],
+ ['11_近耳侧视','近耳侧视','亮面沿耳廓转折，耳内较暗。此处的材质差异只表现表面状态，无分件铸造的含义。'],
+ ['12_口鼻近景','鼻翼与唇缝','面颊的短纹在鼻翼上方逐渐收细。鼻端、唇线及口缝保留原有形状。'],
+ ['13_独立小座','独立小座','参考同园细粒汉白玉，以浅灰白云带和细微晶粒表现石质。石纹位置与表面磨光程度均为推定。'],
+ ['14_眼周与鼻梁','眼周铸纹','对照马首翻模记录，模拟短而断续的圆脊。眉骨与颊面的高光被细纹打散，眼缘仍保持光洁。'],
+ ['15_束腰与座沿','束腰与座沿','石纹沿束腰转角连续延伸，靠近座沿处保留柔和的磨光。未加入现代残损和大面积污垢。'],
+ ['16_背面全像','背面全像','背面也应用同一套材质。清代铜版画无法直接提供这一视角，图中背面与纹理均属推定。']
+];
+const $=id=>document.getElementById(id);
+views.forEach(([file,n],i)=>$('views').add(new Option(file.slice(0,2)+'　'+n,i)));
+function show(k){
+ k=(k+views.length)%views.length;const [file,n,caption]=views[k];$('views').selectedIndex=k;
+ $('serial').textContent=file.slice(0,2)+' / 16';$('name').textContent=n;$('caption').textContent=caption;
+ $('fullOld').href=$('before').src='同机位/精修前/'+file+'.png';$('fullNew').href=$('after').src='同机位/精修后/'+file+'.png';
+ $('after').onload=()=>$('images').style.setProperty('--width',Math.floor(770*$('after').naturalWidth/$('after').naturalHeight)+'px');
+ history.replaceState(null,'','#'+file.slice(0,2));
+}
+function mode(slide){
+ $('pairMode').setAttribute('aria-pressed',!slide);$('slideMode').setAttribute('aria-pressed',slide);
+ $('images').classList.toggle('slide',slide);$('range').hidden=!slide;
+ $('how').textContent=slide?'在图上左右拖动分界线。左边为 R2.2，右边为 R2.3。':'用左右方向键切换机位。切到「拖动对照」可逐处核对轮廓。';
+}
+$('range').oninput=e=>$('images').style.setProperty('--x',e.target.value+'%');
+$('views').onchange=()=>show($('views').selectedIndex);$('next').onclick=()=>show($('views').selectedIndex+1);$('prev').onclick=()=>show($('views').selectedIndex-1);
+$('pairMode').onclick=()=>mode(false);$('slideMode').onclick=()=>mode(true);
+document.addEventListener('keydown',e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
+show((parseInt(location.hash.slice(1),10)||2)-1);if(innerWidth<690)mode(true);
+</script></body></html>
