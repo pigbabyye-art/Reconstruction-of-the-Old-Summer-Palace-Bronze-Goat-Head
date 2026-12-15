@@ -1,0 +1,46 @@
+const {chromium}=require('/Users/pigbaby/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright')
+const path=require('path'),url=require('url'),assert=require("assert"),fs=require('node:fs')
+;(async()=>{
+const b=await chromium.launch({headless:true,executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--disable-background-networking','--disable-component-update','--disable-sync','--disable-default-apps','--no-first-run','--disable-gpu']})
+try {
+const p=await b.newPage({viewport:{width:1260,height:980}})
+await p.route(/^https?:/,r=>r.abort())
+let errors=[];p.on('pageerror', err=>errors.push(String(err)))
+await p.goto(url.pathToFileURL(path.resolve("第一次审核.html")).href)
+await p.evaluate(()=>document.fonts.ready)
+assert.equal(await p.locator('details').count(),45)
+await p.locator('[data-cut="0"]').click()
+await p.locator('[data-cut="51"]').click()
+await p.locator('#search').fill('铜鹅')
+assert.equal(await p.locator('details:visible').count(),1)
+await p.locator('#search').fill('')
+await p.getByText('七尊传世兽首与未羊对照').click()
+await p.waitForLoadState("load")
+await p.evaluate(()=>document.fonts.ready)
+assert.equal(await p.locator('section').count(),7)
+assert.equal(await p.evaluate(()=>[...document.images].filter(i=>!i.naturalWidth).length),0)
+const btn=p.locator('section button')
+console.log('Pictures',await btn.count())
+const hrefs=await p.evaluate(()=>[...document.links].map(i=>i.getAttribute('href')).filter(Boolean))
+for(const href of hrefs) if(!href.startsWith('http')&&!href.startsWith('#'))assert(fs.existsSync(url.fileURLToPath(new URL(href,p.url()))))
+for(let i of [0,1,3,8,19,25,34,38,39,40,41,42,43]){
+ if(i>=await btn.count())continue
+ await btn.nth(i).evaluate(n=>n.click())
+ await p.locator('dialog img').evaluate(el=>el.decode())
+ assert(await p.locator('dialog').isVisible())
+ assert.equal(await p.locator('dialog a').evaluate(el=>el.href),await btn.nth(i).locator('img').evaluate(el=>el.src))
+ await p.keyboard.press('Escape')
+}
+for(let w of [390,720,1250]){
+ await p.setViewportSize({width:w,height:840})
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),w)
+ await p.locator('nav [href="#p4"]').click()
+ assert(p.url().endsWith('#p4'))
+ await btn.nth(37).evaluate(n=>n.click())
+ assert((await p.locator('dialog').boundingBox()).width<=w)
+ await p.locator('#exit').click()
+}
+assert.deepStrictEqual(errors,[])
+console.log('Desktop, mobile, gallery zoom, local links, search and original viewer passed')
+}finally{await b.close()}
+})()
