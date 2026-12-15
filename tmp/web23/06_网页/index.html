@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#112928">
+<title>未羊坐像与小座 · 材质 R2.3 · 海晏堂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="1" width="38" height="44" rx="4"/><path d="M8 6v8h9V6M32 6v8h-9V6M7 20h26M9 26h22M6 32h28M20 20v20"/></svg>
+  <div><b>海晏堂</b><small>圆明园 · 材质 R2.3</small></div>
+ </div>
+ <nav aria-label="展示方式">
+  <button id="look" aria-pressed="true">造像鉴赏</button><button id="learn" aria-pressed="false">曲面生成</button>
+ </nav>
+ <div class="utilities"><button id="lighting" title="布光" aria-label="布光"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2M18 18l2 2M4 20l2-2M18 6l2-2"/></svg></button><button id="about" aria-label="复原依据及操作说明" title="复原依据及操作说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></svg></button>
+ <button id="full" aria-label="全屏切换" title="全屏切换"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button></div>
+</header>
+<main>
+ <canvas id="viewport" tabindex="0" aria-label="未羊三维造像。拖动旋转、滚轮缩放、右键拖动平移、点按部件查看说明。"></canvas>
+ <section class="caption">
+  <div class="sub" id="label">长春园　/　北列第四尊</div>
+  <h1 id="heading">未羊坐像</h1>
+  <p id="subtitle">清 · 乾隆时期<br>海晏堂十二生肖水法</p>
+ </section>
+ <section class="side" id="mainTools">
+  <select id="partSelect" aria-label="查看部件"><option value="0">全像 · 查看部件</option></select>
+  <h2>人身材质</h2>
+  <div class="switch">
+   <button id="a" aria-pressed="true"><i class="stone"></i>石身</button><button id="b" aria-pressed="false"><i class="bronze"></i>铜身</button>
+  </div>
+  <p id="evidence">A　主案 · 铜首石身</p>
+  <div class="line"><label for="split">部件分解</label><output id="splitOut" for="split">0%</output></div>
+  <input type="range" id="split" min="0" max="100" value="0">
+  <div class="line"><button class="flag" id="wire" aria-pressed="false"><i></i>线框</button><button class="flag" id="spin" aria-pressed="false"><i></i>自转</button></div>
+ </section>
+ <section class="side" id="curveTools" hidden>
+  <h2>羊角 · 变截面扫掠</h2>
+  <div class="steps"><button>01　中心线</button><button>02　截面环</button><button>03　生成面</button><button>04　成品</button></div>
+  <div class="line"><label for="sweep">扫掠进度</label><output id="sweepOut" for="sweep">75%</output></div>
+  <input id="sweep" type="range" min="0" max="100" value="75">
+  <div class="line"><button id="play">播放过程</button><button id="control" aria-pressed="true" class="flag"><i></i>控制点</button></div>
+ </section>
+ <section class="info" aria-live="polite"><h2 id="partTitle">材质依据</h2><p id="partNote">羊首参照同组马首的红铜，石身与小座参照同园汉白玉。原件的成分及表面状态仍待证实。</p><div id="references" hidden><a id="source" target="_blank" rel="noopener">原始出处 ↗</a><button id="return">返回全像</button></div></section>
+ <div class="camera">
+  <button id="reset" title="复位 (R)" aria-label="恢复初始视角"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 4v7h7"/></svg></button>
+  <span></span>
+  <select id="preset" aria-label="标准视角">
+   <option value="oblique">斜视</option><option value="front">正面</option><option value="back">背面</option><option value="left">左侧</option><option value="right">右侧</option><option value="top">俯视</option><option value="under">仰视</option><option id="headView" value="head">羊首</option><option id="baseView" value="base">小座</option><option disabled value="free">自由</option>
+  </select>
+  <span></span>
+  <button id="minus" aria-label="缩小" title="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="plus" aria-label="放大" title="放大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+  <div id="finish" role="group" aria-label="同光照下对比表面材质">
+   <button id="legacy" aria-pressed="false" title="使用 R2.2 原始材质参数"><span>R2.2 </span>素色</button>
+   <button id="mapped" aria-pressed="true" title="使用 R2.3 表面贴图"><span>R2.3 </span>贴图</button>
+  </div>
+ </div>
+ <section id="lamp" hidden>
+  <div class="line"><label for="angle">灯光方向</label><output for="angle" id="angleOut">−43°</output></div>
+  <input type="range" id="angle" min="-180" max="180" value="-43">
+  <div class="line"><label for="power">主光强度</label><output for="power" id="powerOut">100%</output></div>
+  <input type="range" id="power" min="0" max="210" value="100">
+  <div class="line"><button id="defaultLight">重置布光</button><button id="dismissLight">收起</button></div>
+ </section>
+ <div id="status" role="status">正在载入三维模型和材质…</div>
+</main>
+<footer><span>拖动旋转　·　右键平移　·　滚轮缩放　·　点按部件</span><span id="stats">WebGL 2</span></footer>
+<dialog id="details">
+ <button id="close" aria-label="关闭">×</button>
+ <div class="sub">资料与操作</div>
+ <h2>未羊坐像与小座</h2>
+ <p>清代《海晏堂西面》第十图显示北列第四尊未羊。沿用已审核的复原图纸与 R2.2 轮廓。耳背、口鼻进深、握持角度仍有推定，持物的器名与材质未定。</p>
+ <h3>材质依据</h3>
+ <p><a href="https://www.dpm.org.cn/lemmas/244051.html" target="_blank" rel="noopener">故宫博物院《海晏堂大水法》</a>记述铜首、石身、石台。A 案据此复原，B 案保留低置信的铜身假设。</p>
+ <p><a href="https://zyk.bjhd.gov.cn/ywdt/hdyw/202012/t20201201_4436861.shtml" target="_blank" rel="noopener">海淀区政府公布的同组马首检测结果</a>显示含铜约 98%、铅约 1%，另有铁和锌。羊首参照这种红铜，呈暖红褐色。</p>
+ <p><a href="https://www.yuanmingyuanpark.cn/xs/ktsb/201012/t20101226_4171320.html" target="_blank" rel="noopener">《圆明园研究》第 20 期</a>收录同园汉白玉矿物学表，白云石约占 97%，方解石约占 2%，其余约 1%。主案石身与两案小座参照细粒汉白玉。</p>
+ <p>尚未找到羊首与专属小座的直接检测报告。纹理、色泽和反射强弱均为复原推定。用底栏“素色”和“贴图”在相同视角与布光下对照 R2.2 材质参数和 R2.3 贴图。</p>
+ <h3>操作</h3>
+ <p>单指拖动旋转，双指缩放和平移。鼠标右键或按住 Shift 拖动平移。点按模型查部件，点空白取消。键盘聚焦画布后，方向键旋转，＋／－缩放，R 复位。标准六视使用正交投影。分解距离仅供观察。曲面生成页分步展示双角构建。</p>
+ <p>参考著录　<a target="_blank" rel="noopener" href="https://www.dpm.org.cn/collection/paint/370850.html">故宫博物院，故00009172-10/20</a>。<a target="_blank" rel="noopener" href="https://www.info.gov.hk/gia/general/brandhk/0109004.htm">香港特别行政区政府《圆明园四尊生肖铜首展出》</a>，2004 年 1 月 9 日。</p>
+</dialog>
+<script src="model.js"></script>
+<script src="geometry.js"></script>
+<script src="engine.js"></script>
+<script src="viewer.js"></script>
+</body></html>
