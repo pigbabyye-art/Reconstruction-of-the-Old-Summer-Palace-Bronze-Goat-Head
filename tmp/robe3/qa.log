@@ -1,0 +1,15 @@
+00:01.989  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe3/0.png'
+00:03.039  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe3/1.png'
+00:04.038  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe3/2.png'
+00:05.027  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe3/3.png'
+00:06.030  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe3/4.png'
+R09_seated_drapery verts 27074 ngon 0 nonmanifold 0 overlap 0 []
+overlap or reversed []
+0 83.6254894733429 717.219614982605
+1 268.4832811355591 829.9999982118607
+2 154.99358773231506 602.4074643850327
+R06_inner_facing verts 856 ngon 0 nonmanifold 0 overlap 0 []
+R06_outer_facing verts 856 ngon 0 nonmanifold 0 overlap 0 []
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

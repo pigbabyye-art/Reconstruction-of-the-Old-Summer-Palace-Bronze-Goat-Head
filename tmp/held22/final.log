@@ -1,0 +1,96 @@
+try 0 None None
+at R09_seated_drapery 30.96 at point 457.4 475.5 246.2 faces 0
+at R06_inner_facing 32.624 at point 353.4 429.9 247.4 faces 0
+at R06_outer_facing 26.701 at point 408.8 440.8 246.1 faces 0
+at R07_L_palm_fingers -1.219 at point 462.8 469.0 234.0 faces 122
+at R07_L_thumb -0.602 at point 442.0 453.2 232.1 faces 29
+AUDIT 449940 39 problems []
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+08:57:47 | INFO: Starting glTF 2.0 export
+08:57:47 | INFO: Extracting primitive: R01_Eye_L
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R01_Eye_R
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R01_Face
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R01_Iris_L
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R01_Iris_R
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R01_Lid_lowerL
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R01_Lid_lowerR
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R01_Lid_upperL
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R01_Lid_upperR
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R02_Horn_Left
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R02_Horn_Right
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R03_Concha_L
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R03_Concha_R
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R03_Helix_L1
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R03_Helix_L-1
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R03_Helix_R1
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R03_Helix_R-1
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R03_Pinna_L
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R03_Pinna_R
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R04_Mouth
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R04_Naris_L
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R04_Naris_R
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R04_Philtrum
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R05_Neck
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R06_inner_facing
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R06_outer_facing
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R07_L_draped_sleeve
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R07_L_palm_fingers
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R07_L_thumb
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R07_L_turned_cuff
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R07_R_draped_sleeve
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R07_R_palm_fingers
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R07_R_thumb
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R07_R_turned_cuff
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R08_unidentified_held_object
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R09_seated_drapery
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R10_Top
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R11_Cove
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Extracting primitive: R12_Foot
+08:57:47 | INFO: Primitives created: 1
+08:57:47 | INFO: Finished glTF 2.0 export in 0.15363407135009766 s
+00:06.038  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/verify_oblique.png'
+00:08.833  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/verify_hand.png'
+00:11.593  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/verify_top2.png'
+
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

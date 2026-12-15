@@ -1,0 +1,7 @@
+/Users/pigbaby/Projects/圆明园羊首/05_模型/源码/build.py:89: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=worldscene;worldscene.use_nodes=True
+00:01.537  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/初模.png'
+Info: Saved as "整体初模.blend"
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

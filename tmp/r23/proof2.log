@@ -1,0 +1,12 @@
+00:00.335  blend            | Read blend: "/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/羊首完整单体.blend"
+/Users/pigbaby/Projects/圆明园羊首/10_材质R2.3/05_建模/geometry/studio.py:29: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('R2.3 • '+fam);mat.use_nodes=True
+00:04.681  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/r23/head.png'
+00:08.973  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/r23/stone.png'
+00:14.743  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/r23/whole.png'
+00:30.314  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/10_材质R2.3/05_建模/渲染/主案.png'
+00:46.366  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/10_材质R2.3/05_建模/渲染/铜身对照.png'
+Info: Saved as "羊首完整单体.blend"
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

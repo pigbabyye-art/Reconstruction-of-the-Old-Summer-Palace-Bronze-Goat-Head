@@ -1,0 +1,50 @@
+    # V02, K12 / K13 constrain the two masses. The courses below follow
+    # the R2.0 front and D04 drawings, with inferred carving depths.
+    if p>8.8:
+        # High knee. Broad continuous folds turn outwards on the seat.
+        # Leave the top of the knee smooth and the vertical run unbroken.
+        t=_sat((p-10.)/8.)
+        end=_ramp((p-14.2)/4.)
+        if .13<u<5.6:
+            h+=_ramp((p-9.6)/2.9)*_ramp((19.3-p)/2.9)*(
+                13.4*_ridge((u-1.49+.08*t-.86*end)/.31)
+                +10.1*_ridge((u-2.49-.04*t-.52*end)/.28)
+                +5.6*_ridge((u-3.24+.29*t-.54*end)/.28))
+            h+=band(13.6,2.6)*4.1*_ridge((u-2.18+.18*t-.72*end)/.17)
+            h+=fan(4.37,1.03)*5.9*_ridge((p-14.3+1.23*(u-4.5)**2)/.65)
+            h+=fan(4.11,.84)*3.6*_ridge((p-15.85+.96*(u-4.2)**2)/.55)
+        # Low knee crest rising to X ~279 Y ~620, falling to the hem
+        # on either side. Carve into the uphill side of the fold only.
+        if -3.72<u<2.5:
+            crest=_guide(u,(-3.,16.0,14.8,12.9,10.83,11.03,11.52,11.66,
+                            12.62,14.05,15.51,17.08,18.))
+            cut=_ramp((u+3.7)/1.18)*_ramp((2.35-u)/1.08)
+            width=.64+.49*min(1.,abs(u+1.34))
+            h+=cut*_ramp((p-8.8)/1.65)*(
+                12.4*exp(-((p-crest)/width)**2)
+                -8.9*exp(-((p-crest+.66*width)/(.34*width))**2))
+            h+=fan(-1.04,.81)*3.75*_ridge((p-crest-.71)/.33)
+            # Gather the underside in three staggered sweeps. Each
+            # dies into the next before the centre of the robe.
+            h+=fan(-2.35,.73)*7.8*_ridge((p-15.16+1.45*(u+2.69)**2)/.56)
+            h+=fan(-1.73,.93)*9.1*_ridge((p-16.17+1.08*(u+2.)**2)/.59)
+            h+=fan(-.70,.99)*8.7*_ridge((p-16.95+1.07*(u+.83)**2)/.56)
+            h+=fan(.73,.61)*5.9*_ridge((p-17.68+1.88*(u-.16)**2)/.52)
+        h+=fan(-4.08,1.32)*(6.6*_ridge((p-12.8-1.18*(u+4.42))/.57)
+                              +5.2*_ridge((p-14.34-1.37*(u+4.46))/.64))
+        # Pooling on the seat. Set off the lip with a shallow undercut,
+        # preserving both the back contour and the Y=830 contact plane.
+        h+=band(17.73,1.17)*(6.2*_ridge((u-1.2-.42*end)/.31)
+                              +6.7*_ridge((u-2.27-.4*end)/.25)
+                              +5.8*_ridge((u+2.14+.61*end)/.26))
+        h+=_ridge((p-17.94+.11*fan(-1.4,1.)+.16*fan(2.4,.68))/.28)*3.8
+    return h*_ramp((p-.9)/2.1)*_ramp((20.-p)/1.25)
+
+def _guide(u, knots):
+    """Uniform half-step samples of a crease in the drapery chart."""
+    t=max(0.,min(len(knots)-2.,2*(u-knots[0])))
+    i=floor(t)+1
+    s=t-floor(t)
+    a,b,c,d=(knots[max(1,min(len(knots)-1,k))] for k in (i-1,i,i+1,i+2))
+    return b+.5*s*(c-a+s*(2*a-5*b+4*c-d+s*(3*(b-c)+d-a)))
+

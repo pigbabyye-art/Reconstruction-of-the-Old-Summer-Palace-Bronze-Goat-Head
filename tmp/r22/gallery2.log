@@ -1,0 +1,30 @@
+[
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ 0, 0 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0.02, -0.01 ] },
+  { space: 26, clips: [ -0, 0 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0, -0.01 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0.01, -0 ] },
+  { space: 26, clips: [ -0, -0.01 ] },
+  { space: 33, clips: [ -0.01 ] },
+  { space: 62, clips: [] }
+]
+[
+  {
+    width: 1366,
+    height: 900,
+    views: 12,
+    modeTests: [ 'pair', 'slider', 'keyboard', 'pointer', 'fullResPairLoaded' ]
+  },
+  {
+    width: 390,
+    height: 844,
+    views: 12,
+    modeTests: [ 'pair', 'slider', 'keyboard', 'pointer', 'fullResPairLoaded' ]
+  }
+]

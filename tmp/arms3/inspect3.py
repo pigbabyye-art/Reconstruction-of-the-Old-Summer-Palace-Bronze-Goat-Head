@@ -1,0 +1,57 @@
+import bpy,bmesh,pathlib,sys,os
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+here=pathlib.Path(__file__).resolve().parent
+sys.path.insert(0,str(here.parents[1]/'05_模型/源码'))
+import geometry,arms,robe
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.context.preferences.filepaths.save_version=0
+arms.build()
+robe.build()
+bpy.context.view_layer.update()
+deps=bpy.context.evaluated_depsgraph_get()
+trees={}
+for ob in bpy.context.scene.objects:
+    bm=bmesh.new()
+    bm.from_object(ob,deps)
+    mesh=BVHTree.FromBMesh(bm)
+    bm.faces.ensure_lookup_table()
+    counted=[(i,j) for i,j in mesh.overlap(mesh) if i<j and not set(bm.faces[i].verts)&set(bm.faces[j].verts)]
+    trees[ob.name]=mesh
+    print('mesh',ob.name,len(bm.verts),len(counted),len([e for e in bm.edges if not e.is_manifold]))
+    if len(counted)>0:
+       locs=[bm.faces[i].calc_center_median() for i,j in counted]
+       coords=[(round(p.x*500+400),round(1000-p.z*500),round(p.y*500+400)) for p in locs]
+       print('bad:',[(min(k),max(k)) for k in zip(*coords)],coords[:5])
+    bm.free()
+for n in trees:
+    print(n,[(m,len(trees[n].overlap(trees[m]))) for m in trees if n!=m and trees[n].overlap(trees[m])])
+def aim(obj,point):
+    obj.rotation_euler=(Vector(point)-obj.location).to_track_quat('-Z','Y').to_euler()
+def setup():
+    scene=bpy.context.scene;scene.render.engine='CYCLES'
+    scene.cycles.samples=5;scene.cycles.max_bounces=2;scene.cycles.use_denoising=True
+    scene.render.threads_mode='FIXED';scene.render.threads=4
+    scene.world=bpy.data.worlds.new('Grey');scene.world.use_nodes=True
+    bg=scene.world.node_tree.nodes.get('Background');bg.inputs[0].default_value=(.14,.17,.18,1)
+    scene.render.resolution_percentage=100
+    bpy.ops.object.camera_add()
+    scene.camera=bpy.context.object;scene.camera.data.type='ORTHO'
+    for point,size,energy in [((-2,-3,4),2,214),((2,-2,2),2.5,42),((3,3,3),1.8,157)]:
+        bpy.ops.object.light_add(type='AREA',location=point)
+        li=bpy.context.object
+        li.data.energy=energy;li.data.size=size
+        aim(li,(0,0,1))
+    return scene
+def draw(scene,name,view,width,focus,size):
+    camera=scene.camera;camera.location=Vector(view)+Vector(focus)
+    aim(camera,focus)
+    camera.data.ortho_scale=width
+    scene.render.filepath=str(here/(name+'.png'))
+    scene.render.resolution_x,scene.render.resolution_y=size
+    bpy.ops.render.render(write_still=True)
+if not os.getenv("SKIP"):
+    scene=setup()
+    draw(scene,'front',(0,-3,0),1.12,(0,0,1.05),(800,568))
+    draw(scene,'angle',(-2,-3,1),1.18,(0,-.18,1.04),(740,534))
+    draw(scene,'lateral',(3,-1.2,.7),1.15,(0,-.2,.99),(670,520))

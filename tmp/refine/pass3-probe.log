@@ -1,0 +1,13 @@
+probe [('R02_Horn_Left', 3104, 6204, 'e06aa3be0eab73947e3827251d1501f96f0b7fa165d9190506281a3832de33e4'), ('R02_Horn_Right', 3104, 6204, 'c82cb1cf07ab393e91fa6a971cb2204e16e6f9ae140b972a9d773f34232981e4')]
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+08:37:44 | INFO: Starting glTF 2.0 export
+08:37:44 | INFO: Extracting primitive: R02_Horn_Left
+08:37:44 | INFO: Primitives created: 1
+08:37:44 | INFO: Extracting primitive: R02_Horn_Right
+08:37:44 | INFO: Primitives created: 1
+08:37:44 | INFO: Finished glTF 2.0 export in 0.009310007095336914 s
+
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

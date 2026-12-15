@@ -1,0 +1,52 @@
+mesh R07_L_draped_sleeve 25442 0 0 0.03979248613231408 0
+mesh R07_L_turned_cuff 2560 0 0 0.0009099947745901943 0
+mesh R07_R_draped_sleeve 25442 0 0 0.05262711912994618 0
+mesh R07_R_turned_cuff 2560 0 0 0.0009364137298749603 0
+mesh R07_L_palm_fingers 12626 0 0 0.0021177572966182387 0
+mesh R07_L_thumb 478 0 0 0.00025374229184974516 0
+mesh R07_R_palm_fingers 12626 0 0 0.0023149952453880925 0
+mesh R07_R_thumb 478 0 0 0.0002325396991356888 0
+mesh R08_unidentified_held_object 914 0 0 0.0011004555147928739 0
+mesh R09_seated_drapery 49234 0 0 0.5118015727872075 0
+mesh R06_inner_facing 856 0 0 0.0016310782079493008 0
+mesh R06_outer_facing 856 0 0 0.0019205029348175842 0
+R07_L_draped_sleeve [('R07_L_turned_cuff', 512), ('R07_L_palm_fingers', 374), ('R09_seated_drapery', 922), ('R06_outer_facing', 197)]
+R07_L_turned_cuff [('R07_L_draped_sleeve', 512), ('R09_seated_drapery', 196), ('R06_outer_facing', 122)]
+R07_R_draped_sleeve [('R07_R_turned_cuff', 564), ('R07_R_palm_fingers', 382), ('R09_seated_drapery', 870), ('R06_inner_facing', 20)]
+R07_R_turned_cuff [('R07_R_draped_sleeve', 564), ('R09_seated_drapery', 122)]
+R07_L_palm_fingers [('R07_L_draped_sleeve', 374), ('R07_L_thumb', 168), ('R08_unidentified_held_object', 282), ('R09_seated_drapery', 260)]
+R07_L_thumb [('R07_L_palm_fingers', 168), ('R08_unidentified_held_object', 25)]
+R07_R_palm_fingers [('R07_R_draped_sleeve', 382), ('R07_R_thumb', 104), ('R09_seated_drapery', 393)]
+R07_R_thumb [('R07_R_palm_fingers', 104)]
+R08_unidentified_held_object [('R07_L_palm_fingers', 282), ('R07_L_thumb', 25)]
+R09_seated_drapery [('R07_L_draped_sleeve', 922), ('R07_L_turned_cuff', 196), ('R07_R_draped_sleeve', 870), ('R07_R_turned_cuff', 122), ('R07_L_palm_fingers', 260), ('R07_R_palm_fingers', 393), ('R06_inner_facing', 568), ('R06_outer_facing', 572)]
+R06_inner_facing [('R07_R_draped_sleeve', 20), ('R09_seated_drapery', 568), ('R06_outer_facing', 81)]
+R06_outer_facing [('R07_L_draped_sleeve', 197), ('R07_L_turned_cuff', 122), ('R09_seated_drapery', 572), ('R06_inner_facing', 81)]
+CONTACT 540 [275, 265, 266, 266, 266, 265, 265, 264, 264, 261, 263, 268, 263]
+CONTACT 550 [274, 263, 264, 264, 263, 263, 262, 262, 261, 258, 264, 260, 253]
+CONTACT 560 [272, 261, 260, 262, 261, 260, 259, 259, 256, 254, 258, 250, 243]
+CONTACT 570 [268, 260, 256, 258, 258, 257, 256, 254, 250, 252, 247, 240, 232]
+CONTACT 580 [260, 259, 251, 252, 253, 253, 252, 248, 244, 245, 238, 231, 224]
+CONTACT 590 [249, 252, 247, 245, 247, 247, 245, 241, 239, 236, 229, 222, 217]
+CONTACT 600 [237, 240, 242, 238, 239, 240, 238, 234, 232, 226, 220, 215, 211]
+CONTACT 610 [225, 228, 232, 232, 231, 231, 228, 225, 223, 217, 213, 209, 206]
+CONTACT 620 [212, 216, 220, 222, 221, 220, 218, 216, 213, 209, 206, 204, 202]
+CONTACT 630 [202, 205, 207, 210, 211, 209, 208, 207, 204, 202, 201, 200, 198]
+CONTACT 640 [196, 199, 201, 202, 202, 201, 200, 199, 197, 196, 196, 196, 195]
+CONTACT 650 [179, 189, 194, 197, 198, 198, 196, 194, 193, 193, 193, 193, 193]
+topology check R07_L_palm_fingers 0.0021177572966182387 0
+topology check R07_R_palm_fingers 0.0023149952453880925 0
+tip (458, 583, 225) -0.25 13.77
+tip (453, 600, 218) -0.59 10.94
+tip (443, 613, 212) -0.57 11.74
+tip (428, 623, 209) -0.05 13.2
+tip rod R07_L_palm_fingers (440, 456, 210) 3.57 26.27
+tip rod R07_L_palm_fingers (422, 443, 219) -1.41 17.29
+tip rod R07_L_palm_fingers (419, 470, 231) -2.48 17.25
+tip rod R07_L_palm_fingers (444, 472, 217) 4.55 23.75
+tip rod R07_L_palm_fingers (477, 476, 222) 12.22 22.27
+tip rod R07_L_palm_fingers (451, 447, 231) 3.4 16.19
+tip rod R07_L_thumb (451, 447, 231) -1.09 22.8
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

@@ -1,0 +1,15 @@
+/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/geometry/build.py:113: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=worldscene;worldscene.use_nodes=True
+00:20.051  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/主案.png'
+00:31.021  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/铜首.png'
+00:47.743  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/铜身对照.png'
+00:51.200  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/正面.png'
+00:54.587  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/背面.png'
+00:57.385  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/左侧.png'
+01:00.435  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/右侧.png'
+01:02.775  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/俯视.png'
+01:04.962  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/仰视.png'
+01:08.240  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/05_建模/渲染/斜视.png'
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

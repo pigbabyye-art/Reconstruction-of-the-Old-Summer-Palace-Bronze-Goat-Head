@@ -1,0 +1,16 @@
+00:06.332  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/pilot_oblique.png'
+00:09.170  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/pilot_front.png'
+00:11.423  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/pilot_side.png'
+00:14.179  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/pilot_slant.png'
+00:17.827  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/pilot_detail.png'
+00:20.314  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/held22/pilot_top.png'
+try 0 None None
+at R09_seated_drapery 30.96 at point 457.4 475.5 246.2 faces 0
+at R06_inner_facing 32.624 at point 353.4 429.9 247.4 faces 0
+at R06_outer_facing 26.701 at point 408.8 440.8 246.1 faces 0
+at R07_L_palm_fingers -1.219 at point 462.8 469.0 234.0 faces 122
+at R07_L_thumb -0.602 at point 442.0 453.2 232.1 faces 29
+AUDIT 449940 39 problems []
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

@@ -1,0 +1,16 @@
+/Users/pigbaby/Projects/圆明园羊首/05_模型/源码/build.py:89: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=worldscene;worldscene.use_nodes=True
+00:03.114  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/试看头部.png'
+00:04.795  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/试看整体.png'
+00:06.043  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/试看正面.png'
+00:08.290  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/正面.png'
+00:10.261  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/背面.png'
+00:12.072  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/左侧.png'
+00:13.900  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/右侧.png'
+00:15.774  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/俯视.png'
+00:17.079  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/仰视.png'
+00:19.060  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/05_模型/渲染/斜视.png'
+AUDIT 219036 78 problems []
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

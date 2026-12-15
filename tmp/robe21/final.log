@@ -1,0 +1,18 @@
+00:03.587  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe21/dr4-0.png'
+00:05.627  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe21/dr4-1.png'
+00:07.394  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe21/dr4-2.png'
+00:09.275  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe21/dr4-3.png'
+00:11.027  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/robe21/dr4-4.png'
+volume 0.5117171854114233 zero 0 winding 0
+R09_seated_drapery verts 49234 ngon 0 nonmanifold 0 overlap 0 []
+overlap or reversed []
+0 84.9890649318695 716.5145218372345
+1 268.48459243774414 829.9999982118607
+2 156.89296424388885 602.449306845665
+volume 0.0016182128770983533 zero 0 winding 0
+R06_inner_facing verts 856 ngon 0 nonmanifold 0 overlap 0 []
+volume 0.0018960529594413866 zero 0 winding 0
+R06_outer_facing verts 856 ngon 0 nonmanifold 0 overlap 0 []
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

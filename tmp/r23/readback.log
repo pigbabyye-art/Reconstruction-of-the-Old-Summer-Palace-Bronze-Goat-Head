@@ -1,0 +1,91 @@
+00:00.425  blend            | Read blend: "/Users/pigbaby/Projects/圆明园羊首/10_材质R2.3/05_建模/羊首完整单体.blend"
+/Users/pigbaby/Projects/圆明园羊首/10_材质R2.3/05_建模/geometry/readback.py:11: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  assert all(o.active_material is not None and o.active_material.use_nodes for o in obs)
+10:23:09 | INFO: Data are loaded, start creating Blender stuff
+10:23:09 | INFO: Blender create Mesh node R01_Eye_L
+10:23:09 | INFO: Blender create Mesh node R01_Eye_R
+10:23:09 | INFO: Blender create Mesh node R01_Face
+10:23:09 | INFO: Blender create Mesh node R01_Iris_L
+10:23:09 | INFO: Blender create Mesh node R01_Iris_R
+10:23:09 | INFO: Blender create Mesh node R01_Lid_lowerL
+10:23:09 | INFO: Blender create Mesh node R01_Lid_lowerR
+10:23:09 | INFO: Blender create Mesh node R01_Lid_upperL
+10:23:09 | INFO: Blender create Mesh node R01_Lid_upperR
+10:23:09 | INFO: Blender create Mesh node R02_Horn_Left
+10:23:09 | INFO: Blender create Mesh node R02_Horn_Right
+10:23:09 | INFO: Blender create Mesh node R03_Concha_L
+10:23:09 | INFO: Blender create Mesh node R03_Concha_R
+10:23:09 | INFO: Blender create Mesh node R03_Helix_L1
+10:23:09 | INFO: Blender create Mesh node R03_Helix_L-1
+10:23:09 | INFO: Blender create Mesh node R03_Helix_R1
+10:23:09 | INFO: Blender create Mesh node R03_Helix_R-1
+10:23:09 | INFO: Blender create Mesh node R03_Pinna_L
+10:23:09 | INFO: Blender create Mesh node R03_Pinna_R
+10:23:09 | INFO: Blender create Mesh node R04_Mouth
+10:23:09 | INFO: Blender create Mesh node R04_Naris_L
+10:23:09 | INFO: Blender create Mesh node R04_Naris_R
+10:23:09 | INFO: Blender create Mesh node R04_Philtrum
+10:23:09 | INFO: Blender create Mesh node R05_Neck
+10:23:09 | INFO: Blender create Mesh node R06_inner_facing
+10:23:09 | INFO: Blender create Mesh node R06_outer_facing
+10:23:09 | INFO: Blender create Mesh node R07_L_draped_sleeve
+10:23:09 | INFO: Blender create Mesh node R07_L_palm_fingers
+10:23:09 | INFO: Blender create Mesh node R07_L_thumb
+10:23:09 | INFO: Blender create Mesh node R07_L_turned_cuff
+10:23:09 | INFO: Blender create Mesh node R07_R_draped_sleeve
+10:23:09 | INFO: Blender create Mesh node R07_R_palm_fingers
+10:23:09 | INFO: Blender create Mesh node R07_R_thumb
+10:23:09 | INFO: Blender create Mesh node R07_R_turned_cuff
+10:23:09 | INFO: Blender create Mesh node R08_unidentified_held_object
+10:23:09 | INFO: Blender create Mesh node R09_seated_drapery
+10:23:09 | INFO: Blender create Mesh node R10_Top
+10:23:09 | INFO: Blender create Mesh node R11_Cove
+10:23:09 | INFO: Blender create Mesh node R12_Foot
+10:23:09 | INFO: glTF import finished in 0.34s
+/Users/pigbaby/Projects/圆明园羊首/10_材质R2.3/05_建模/geometry/readback.py:11: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  assert all(o.active_material is not None and o.active_material.use_nodes for o in obs)
+10:23:10 | INFO: Data are loaded, start creating Blender stuff
+10:23:10 | INFO: Blender create Mesh node R01_Eye_L
+10:23:10 | INFO: Blender create Mesh node R01_Eye_R
+10:23:10 | INFO: Blender create Mesh node R01_Face
+10:23:10 | INFO: Blender create Mesh node R01_Iris_L
+10:23:10 | INFO: Blender create Mesh node R01_Iris_R
+10:23:10 | INFO: Blender create Mesh node R01_Lid_lowerL
+10:23:10 | INFO: Blender create Mesh node R01_Lid_lowerR
+10:23:10 | INFO: Blender create Mesh node R01_Lid_upperL
+10:23:10 | INFO: Blender create Mesh node R01_Lid_upperR
+10:23:10 | INFO: Blender create Mesh node R02_Horn_Left
+10:23:10 | INFO: Blender create Mesh node R02_Horn_Right
+10:23:10 | INFO: Blender create Mesh node R03_Concha_L
+10:23:10 | INFO: Blender create Mesh node R03_Concha_R
+10:23:10 | INFO: Blender create Mesh node R03_Helix_L1
+10:23:10 | INFO: Blender create Mesh node R03_Helix_L-1
+10:23:10 | INFO: Blender create Mesh node R03_Helix_R1
+10:23:10 | INFO: Blender create Mesh node R03_Helix_R-1
+10:23:10 | INFO: Blender create Mesh node R03_Pinna_L
+10:23:10 | INFO: Blender create Mesh node R03_Pinna_R
+10:23:10 | INFO: Blender create Mesh node R04_Mouth
+10:23:10 | INFO: Blender create Mesh node R04_Naris_L
+10:23:10 | INFO: Blender create Mesh node R04_Naris_R
+10:23:10 | INFO: Blender create Mesh node R04_Philtrum
+10:23:10 | INFO: Blender create Mesh node R05_Neck
+10:23:10 | INFO: Blender create Mesh node R06_inner_facing
+10:23:10 | INFO: Blender create Mesh node R06_outer_facing
+10:23:10 | INFO: Blender create Mesh node R07_L_draped_sleeve
+10:23:10 | INFO: Blender create Mesh node R07_L_palm_fingers
+10:23:10 | INFO: Blender create Mesh node R07_L_thumb
+10:23:10 | INFO: Blender create Mesh node R07_L_turned_cuff
+10:23:10 | INFO: Blender create Mesh node R07_R_draped_sleeve
+10:23:10 | INFO: Blender create Mesh node R07_R_palm_fingers
+10:23:10 | INFO: Blender create Mesh node R07_R_thumb
+10:23:10 | INFO: Blender create Mesh node R07_R_turned_cuff
+10:23:10 | INFO: Blender create Mesh node R08_unidentified_held_object
+10:23:10 | INFO: Blender create Mesh node R09_seated_drapery
+10:23:10 | INFO: Blender create Mesh node R10_Top
+10:23:10 | INFO: Blender create Mesh node R11_Cove
+10:23:10 | INFO: Blender create Mesh node R12_Foot
+10:23:10 | INFO: glTF import finished in 0.34s
+PASSED ['studio', 'A', 'B']
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

@@ -1,0 +1,708 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<head>
+<title>
+
+</title>
+<meta http-equiv="Content-Type" content="text/html;CHARSET=utf-8">
+
+<script type="text/javascript">
+<!--
+function DocumentOnLoad() {
+
+}
+function HideRolloverImage() {
+   if (document.originalImages != null)
+      for(var i=0;i < (document.originalImages.length-1);i+=2)
+         document.originalImages[i].src = document.originalImages[i+1];
+}
+function ShowRolloverImage() {
+   var i,j=0,objStr,obj,imgList=new Array,oldList=document.originalImages;
+   for (i=0;i < (ShowRolloverImage.arguments.length-2);i+=3) {
+      objStr = ShowRolloverImage.arguments[(navigator.appName=='Netscape')?i:i+1];
+      if ((objStr.indexOf('document.layers[')==0 && document.layers==null) ||
+          (objStr.indexOf('document.all[')==0 && document.all==null))
+         objStr = 'document'+objStr.substring(objStr.lastIndexOf('.'),objStr.length);
+      obj = eval(objStr);
+      if (obj != null) {
+         imgList[j++] = obj;
+         imgList[j++] = (oldList==null || oldList[j-1]!=obj)?obj.src:oldList[j];
+         obj.src = ShowRolloverImage.arguments[i+2];
+      }
+   }
+   document.originalImages = imgList;
+}
+
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+var vcidwindow = '';
+
+function openvcidwindow(url)
+{
+	if (!vcidwindow.closed && vcidwindow.location)
+	{
+		vcidwindow.location.href = url;
+	}
+	else
+	{
+		vcidwindow=window.open(url,'vcid','height=1000,width=1256, toolbar=yes, scrollbars=yes, resizable=yes, location=yes');
+		if (!vcidwindow.opener) vcidwindow.opener = self;
+	}
+	if (window.focus) {vcidwindow.focus()
+	}
+	} 
+
+
+//-->
+</script>
+<style type="text/css">
+<!-- 
+    a:link {
+        color:#6B7278;
+        text-decoration:underline;
+    }
+    a:active { color:#6B7278 }
+    a:visited { color:#6B7278 }
+    body {
+        background-color:#191817;
+        color:#393838;
+    }
+    .text71 {
+        font-family:'Verdana','Arial','Helvetica','Sans-serif';
+        font-size:12px;
+        text-decoration:none;
+        color:#999999;
+    }
+    .text56 {
+        font-family:'Times New Roman','Times','Serif';
+        font-size:15px;
+        font-style:italic;
+        text-decoration:none;
+        color:#393838;
+    }
+    .text25 {color: #333333;
+	font-size: 9px;
+	line-height: 14px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-style: normal;
+    }
+    .text91 {
+        font-family:'Times New Roman','Times','Serif';
+        font-size:20px;
+        font-style:italic;
+        text-decoration:none;
+        color:#393838;
+    }
+    .text92 {
+        font-family:'华文黑体';
+        font-size:20px;
+        font-style:italic;
+        text-decoration:none;
+        color:#393838;
+    }
+    .tNormal {
+        font-family:'Helvetica','Arial','Sans-serif';
+        font-size:12px;
+        text-decoration:none;
+        color:#393838;
+    }
+    .tNormal96 {
+        font-family:'Helvetica','Arial','Sans-serif';
+        font-size:12px;
+    }
+    .text5 {
+        font-family:'Verdana','Arial','Helvetica','Sans-serif';
+        font-size:12px;
+        text-decoration:none;
+        color:white;
+    }
+    .psidebarreference {
+        line-height:19px;
+    }
+    .pattribution {
+        line-height:19px;
+        text-align:center;
+    }
+    .pTextBoxSubHead {
+        line-height:30px;
+        text-align:center;
+    }
+    .pNormal {
+    }
+    .gubah {
+        position:absolute;
+        left:-10px;
+        top:-230px;
+    }
+    .box1 {
+        width:403px;
+        height:3411px;
+    }
+    .box2 {
+        position:absolute;
+        left:716px;
+        top:476px;
+        width:203px;
+        height:116px;
+    }
+    .box3 {
+        position:absolute;
+        left:716px;
+        top:612px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:192px;
+        height:41px;
+    }
+    .box4 {
+        position:absolute;
+        left:716px;
+        top:1181px;
+        width:203px;
+        height:116px;
+    }
+    .box5 {
+        position:absolute;
+        left:716px;
+        top:1317px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:192px;
+        height:41px;
+    }
+    .box6 {
+        position:absolute;
+        left:716px;
+        top:2064px;
+        width:203px;
+        height:116px;
+    }
+    .box7 {
+        position:absolute;
+        left:716px;
+        top:2200px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:192px;
+        height:41px;
+    }
+    .box8 {
+        position:absolute;
+        left:716px;
+        top:2781px;
+        width:203px;
+        height:116px;
+    }
+    .box9 {
+        position:absolute;
+        left:716px;
+        top:2917px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:211px;
+        height:41px;
+    }
+    .box10 {
+        position:absolute;
+        left:0px;
+        top:0px;
+        background-color:#191817;
+        width:638px;
+        height:1064px;
+    }
+    .box11 {
+        position:absolute;
+        left:10px;
+        top:42px;
+        width:622px;
+        height:117px;
+    }
+    .box12 {
+        position:absolute;
+        left:28px;
+        top:42px;
+        width:585px;
+        height:99px;
+    }
+    .box13 {
+        position:absolute;
+        left:10px;
+        top:141px;
+        width:104px;
+        height:60px;
+    }
+    .box14 {
+        position:absolute;
+        left:114px;
+        top:141px;
+        width:104px;
+        height:60px;
+    }
+    .box15 {
+        position:absolute;
+        left:528px;
+        top:141px;
+        width:104px;
+        height:60px;
+    }
+    .box17 {
+        position:absolute;
+        left:218px;
+        top:141px;
+        width:104px;
+        height:60px;
+    }
+    .box18 {
+        position:absolute;
+        left:320px;
+        top:141px;
+        width:104px;
+        height:60px;
+    }
+    .box19 {
+        position:absolute;
+        left:424px;
+        top:141px;
+        width:104px;
+        height:60px;
+    }
+    .box20 {
+        position:absolute;
+        left:10px;
+        top:201px;
+        background-color:white;
+        width:622px;
+        height:3232px;
+    }
+    .box21 {
+        position:absolute;
+        left:10px;
+        top:224px;
+        background-color:#CCCCCC;
+        width:622px;
+        height:3159px;
+    }
+    .box22 {
+        position:absolute;
+        left:35px;
+        top:281px;
+        background-color:white;
+        width:570px;
+        height:450px;
+    }
+    .box23 {
+        position:absolute;
+        left:68px;
+        top:742px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:502px;
+        height:62px;
+    }
+    .box24 {
+        position:absolute;
+        left:68px;
+        top:906px;
+        background-color:white;
+        width:502px;
+        height:625px;
+    }
+    .box25 {
+        position:absolute;
+        left:68px;
+        top:1541px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:502px;
+        height:158px;
+    }
+    .box26 {
+        position:absolute;
+        left:35px;
+        top:1805px;
+        background-color:white;
+        width:570px;
+        height:457px;
+    }
+    .box27 {
+        position:absolute;
+        left:35px;
+        top:2186.5px;
+        width:570px;
+        height:2px;
+    }
+    .box28 {
+        position:absolute;
+        left:68px;
+        top:2274px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:502px;
+        height:76px;
+    }
+    .box29 {
+        position:absolute;
+        left:35px;
+        top:836.5px;
+        width:570px;
+        height:2px;
+    }
+    .box30 {
+        position:absolute;
+        left:28px;
+        top:859px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:585px;
+        height:38px;
+    }
+    .box31 {
+        position:absolute;
+        left:36px;
+        top:1721.5px;
+        width:570px;
+        height:2px;
+    }
+    .box32 {
+        position:absolute;
+        left:28px;
+        top:1759px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:585px;
+        height:33px;
+    }
+    .box33 {
+        position:absolute;
+        left:35px;
+        top:2489px;
+        background-color:white;
+        width:570px;
+        height:457px;
+    }
+    .box34 {
+        position:absolute;
+        left:35px;
+        top:2957px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:570px;
+        height:139px;
+    }
+    .box35 {
+        position:absolute;
+        left:35px;
+        top:2375.5px;
+        width:570px;
+        height:2px;
+    }
+    .box36 {
+        position:absolute;
+        left:28px;
+        top:2445px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:585px;
+        height:33px;
+    }
+    .box37 {
+        position:absolute;
+        left:28px;
+        top:3410px;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:316px;
+        height:18px;
+    }
+    .box38 {
+        position:absolute;
+        left:0px;
+        top:3432px;
+        background-color:white;
+        width:1008px;
+        height:24px;
+    }
+    .box39 {
+        position:absolute;
+        left:0px;
+        top:0px;
+        background-color:#191817;
+        width:979px;
+        height:31px;
+    }
+    .box40 {
+        position:absolute;
+        left:294px;
+        top:0px;
+        background-color:#191817;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:326px;
+        height:21px;
+    }
+    .box41 {
+        position:absolute;
+        left:370px;
+        top:0px;
+        width:174px;
+        height:17px;
+    }
+    .box42 {
+        position:absolute;
+        left:632px;
+        top:0px;
+        background-color:#191817;
+        padding-top:1px;
+        padding-left:0px;
+        padding-bottom:0px;
+        padding-right:0px;
+        width:84px;
+        height:21px;
+    }
+.style1 {font-size:20px; text-decoration:none; color:#393838; font-family: '华文黑体';}
+ -->
+</style>
+</head>
+
+<body topmargin="0" leftmargin="0" marginheight="0" marginwidth="0" onLoad=
+"DocumentOnLoad()">
+<div class="gubah">
+<table border="0" cellspacing="0" cellpadding="0" align="left">
+    <tr>
+        <td colspan="2"></td><td valign="top" width="1" height="45">
+        <img src="image/qwdspacer.gif" alt="" width="1" height="45" border="0"></td>
+    </tr>
+    <tr>
+        <td></td><td valign="top" width="403" height="3411">
+        
+        </td><td valign="top" width="1" height="3411">
+        <img src="image/qwdspacer.gif" alt="" width="1" height="3411" border=
+        "0"></td>
+    </tr>
+    <tr>
+        <td valign="top" width="574" height="1">
+        <img src="image/qwdspacer.gif" alt="" width="574" height="1" border=
+        "0"></td><td valign="top" width="403" height="1">
+        <img src="image/qwdspacer.gif" alt="" width="403" height="1" border=
+        "0"></td><td valign="top" width="1" height="1">
+        <img src="image/qwdspacer.gif" alt="" width="1" height="1" border="0"></td></tr>
+</table>
+<div class="box11">
+    <img src="image/Picture183_Copy21026.png" alt="" width="622" height="117" 
+    border="0"></div>
+<div class="box12">
+    <img src="image/Text65667_Copy23795.png" alt=
+    "The Garden of Perfect Brightness&mdash;3 Destruction, Looting, and Me" 
+    width="585" height="99" border="0"></div>
+<div class="box13">
+    <a href="e101.htm" onMouseOut="HideRolloverImage()" onMouseOver=
+    "ShowRolloverImage('document.ymy3essaychap6ro10123793','document.ymy3essaychap6ro10123793','image/ymy3_essay_chap6_ro10229225.jpg')"><img 
+    src="image/ymy3_essay_chap6_ro10123793.png" alt="ymy3_essay_chap6_ro101.jpg"
+     width="104" height="60" border="0" name="ymy3essaychap6ro10123793"></a></div>
+<div class="box14">
+    <a href="e201.htm" onMouseOut="HideRolloverImage()" onMouseOver=
+    "ShowRolloverImage('document.ymy3essaychap6ro20123791','document.ymy3essaychap6ro20123791','image/ymy3_essay_chap6_ro20229197.jpg')"><img 
+    src="image/ymy3_essay_chap6_ro20123791.png" alt="ymy3_essay_chap6_ro201.jpg"
+     width="104" height="60" border="0" name="ymy3essaychap6ro20123791"></a></div>
+<div class="box15">
+    <a href="sources1.htm"><img src="image/ymy2_essay_chap6_ro60123789.png" alt=
+    "ymy2_essay_chap6_ro601.jpg" width="104" height="60" border="0"></a></div>
+<div class="box15">
+    <a href="sources1.htm" onMouseOut="HideRolloverImage()" onMouseOver=
+    "ShowRolloverImage('document.ymy3essaychap6ro60125893','document.ymy3essaychap6ro60125893','image/ymy3_essay_chap6_ro60229085.jpg')"><img 
+    src="image/ymy3_essay_chap6_ro60125893.png" alt="ymy3_essay_chap6_ro601.jpg"
+     width="104" height="60" border="0" name="ymy3essaychap6ro60125893"></a></div>
+<div class="box17">
+    <a href="e301.htm" onMouseOut="HideRolloverImage()" onMouseOver=
+    "ShowRolloverImage('document.ymy3essaychap6ro30123787','document.ymy3essaychap6ro30123787','image/ymy3_essay_chap6_ro30229169.jpg')"><img 
+    src="image/ymy3_essay_chap6_ro30123787.png" alt="ymy3_essay_chap6_ro301.jpg"
+     width="104" height="60" border="0" name="ymy3essaychap6ro30123787"></a></div>
+<div class="box18">
+    <a href="e401.htm" onMouseOut="HideRolloverImage()" onMouseOver=
+    "ShowRolloverImage('document.ymy3essaychap6ro40123785','document.ymy3essaychap6ro40123785','image/ymy3_essay_chap6_ro40229141.jpg')"><img 
+    src="image/ymy3_essay_chap6_ro40123785.png" alt="ymy3_essay_chap6_ro401.jpg"
+     width="104" height="60" border="0" name="ymy3essaychap6ro40123785"></a></div>
+<div class="box19">
+    <a href="e501.htm" onMouseOut="HideRolloverImage()" onMouseOver=
+    "ShowRolloverImage('document.ymy3essaychap6ro50123783','document.ymy3essaychap6ro50123783','image/ymy3_essay_chap6_ro50229113.jpg')"><img 
+    src="image/ymy3_essay_chap6_ro50123783.png" alt="ymy3_essay_chap6_ro501.jpg"
+     width="104" height="60" border="0" name="ymy3essaychap6ro50123783"></a></div>
+<div class="box21">
+    <img src="image/Picture23761_Copy24127.gif" alt="" width="622" height="3159"
+     border="0"></div>
+<div class="box22">
+    <a href="javascript:openvcidwindow('../gallery/pages/ohlmer_1873_E_EuPav_ChMM.htm');" ><img src="image/ohlmer_1873_E_EuPav_Ch24126.jpg" alt=
+    "ohlmer_1873_E_EuPav_ChMM.jpg" width="570" height="450" border="0" id="O2" name="O2"></a></div>
+<div class="box23">
+    <div class="pattribution">
+        <span class="text56">Xieqiqu, north fa&ccedil;ade </span>
+    </div>
+    <div class="pattribution">
+        <span class="text56">Depicted in Engraving 2. </span>
+    </div>
+    <div class="pattribution">
+        <span class="text25"><br>[ohlmer_1873_e] </span>
+    </div>
+</div>
+<div class="box24">
+    <a href="javascript:openvcidwindow('../gallery/pages/ohlmer_1873_F_EuPav_ChMM.htm');" ><img src="image/ohlmer_1873_F_EuPav_Ch24124.jpg" alt=
+    "ohlmer_1873_F_EuPav_ChMM.jpg" width="502" height="625" border="0" id="O4" name="O4"></a></div>
+<div class="box25">
+    <div class="pattribution">
+        <span class="text56">Huayuanmen beimian, north fa&ccedil;ade </span>
+    </div>
+    <div class="pattribution">
+        <span class="text56"><!--&nbsp;According to the source website, &ldquo;After Yuanmingyuan was destroyed, Xiyanglou, which was remotely located in the
+ northeastern corner with relatively few guards and well preserved beautiful
+ buildings, became a favorite place for foreigners in Beijing.&rdquo; -->
+        <br>
+        Westerners  felt comfortable in the remote, lightly-guarded Xiyanglou, and often visited the  ruins. 
+ 
+ Here, four customs officials relax at the gate to the Maze. The gazebo
+ can be seen through the archway. Depicted in Engraving 4.        </span>    </div>
+    <div class="pattribution">
+        <span class="text25"><br>
+        <br>[ohlmer_1873_f] </span>    </div>
+</div>
+<div class="box26">
+    <a href="javascript:openvcidwindow('../gallery/pages/ohlmer_1873_G_EuPav_ChMM.htm');" ><img src="image/ohlmer_1873_G_EuPav_Ch24122.jpg" alt=
+    "ohlmer_1873_G_EuPav_ChMM.jpg" width="570" height="457" border="0" id="O8" name="O8"></a></div>
+<div class="box27">
+    <img src="image/Line17057_Copy30102.gif" alt="" width="570" height="2" 
+    border="0"></div>
+<div class="box28">
+    <div class="pattribution">
+        <span class="text56">Fangwaiguan. Depicted in Engraving 8 </span>
+    </div>
+    <div class="pattribution">
+        <span class="text25"><br>[ohlmer_1873_g] </span>
+    </div>
+</div>
+<div class="box29">
+    <img src="image/Line17057_Copy30104.gif" alt="" width="570" height="2" 
+    border="0"></div>
+<div class="box30">
+    <div class="pTextBoxSubHead">
+        <span class="text91">Gate to the Garden, Huayuanmen </span><span class=
+        "style1">&#33457;&#22290;&#38272; </span>    </div>
+</div>
+<div class="box31">
+    <img src="image/Line17057_Copy30145.gif" alt="" width="570" height="2" 
+    border="0"></div>
+<div class="box32">
+    <div class="pTextBoxSubHead">
+        <span class="text91">Observatory of Lands Beyond, Fangwaiguan </span><span 
+        class="style1">&#26041;&#22806;&#35264;</span>    </div>
+</div>
+<div class="box33">
+    <a href="javascript:openvcidwindow('../gallery/pages/ohlmer_1873_H_EuPav_ChMM.htm');" ><img src="image/ohlmer_1873_H_EuPav_Ch30213.jpg" alt=
+    "ohlmer_1873_H_EuPav_ChMM.jpg" width="570" height="457" border="0" id="O10" name="O10"></a></div>
+<div class="box34">
+    <div class="pattribution">
+        <span class="text56">Haiyantang, west fa&ccedil;ade </span>
+    </div>
+    <div class="pattribution">
+        <span class="text56"><br>
+        The best-known view of the Haiyantang, showing the large clam-shell fountain in
+ the center, but missing the zodiac animal statues that formed the
+ clock-fountains. The largest structure in the European section, the Haiyangtang
+ housed a reservoir that supplied water to all the fountains in the central
+ portion. Depicted in Engraving 10.        </span>    </div>
+    <div class="pattribution">
+        <span class="text25"><br>
+        <br>[ohlmer_1873_h] </span>    </div>
+</div>
+<div class="box35">
+    <img src="image/Line17057_Copy30209.gif" alt="" width="570" height="2" 
+    border="0"></div>
+<div class="box36">
+    <div class="pTextBoxSubHead">
+        <span class="text91">Hall of Calm Seas, Haiyantang </span><span class=
+        "style1">&#28023;&#23476;&#22530; </span>    </div>
+</div>
+<div class="box38">
+    <img src="image/background_essay_botto21031.png" alt=
+    "background_essay_bottom.png" width="1008" height="24" border="0"></div>
+<div class="box39">
+    <img src="image/background_essay5_Copy6124.png" alt="background_essay.png" 
+    width="979" height="31" border="0"></div>
+<div class="box40">
+    <table border="0" cellspacing="0" cellpadding="0" align="left" width="326" 
+    height="20">
+        <tr>
+            <td bgcolor="#191817" valign="bottom" width="326" height="20">
+            <div class="psidebarreference">
+                <span class="text5">YMY 3: Destruction, Looting, and Memory </span>
+            </div>
+            </td></tr>
+    </table>
+</div>
+<div class="box41">
+    <a href="index.htm"><img src="image/Picture874_Copy23794.png" alt="" width=
+    "174" height="17" border="0"></a></div>
+<div class="box42">
+    <table border="0" cellspacing="0" cellpadding="0" align="left" width="84" 
+    height="20">
+        <tr>
+            <td bgcolor="#191817" valign="bottom" width="84" height="20">
+            <div class="psidebarreference">
+                <span class="text5">Essay </span>
+            </div>
+            </td></tr>
+    </table>
+</div>
+</div>
+
+
+
+
+
+</body>
+</html>

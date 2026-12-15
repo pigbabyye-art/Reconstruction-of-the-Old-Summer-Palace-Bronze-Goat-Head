@@ -1,0 +1,32 @@
+/Users/pigbaby/Projects/圆明园羊首/tmp/arms3/candidate.py:36: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new('Grey');scene.world.use_nodes=True
+00:03.323  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/arms3/newfront.png'
+00:05.045  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/arms3/newangle.png'
+00:06.395  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/arms3/newlateral.png'
+mesh R07_L_draped_sleeve 14210 0 0
+mesh R07_L_turned_cuff 2560 0 0
+mesh R07_R_draped_sleeve 14210 0 0
+mesh R07_R_turned_cuff 2560 0 0
+mesh R07_L_palm_fingers 3008 0 0
+mesh R07_L_thumb 478 0 0
+mesh R07_R_palm_fingers 2752 0 0
+mesh R07_R_thumb 478 0 0
+mesh R08_unidentified_held_object 914 0 0
+mesh R09_seated_drapery 27074 0 0
+mesh R06_inner_facing 856 0 0
+mesh R06_outer_facing 856 0 0
+R07_L_draped_sleeve [('R07_L_turned_cuff', 468), ('R07_L_palm_fingers', 260), ('R09_seated_drapery', 688), ('R06_outer_facing', 168)]
+R07_L_turned_cuff [('R07_L_draped_sleeve', 468), ('R09_seated_drapery', 182), ('R06_outer_facing', 122)]
+R07_R_draped_sleeve [('R07_R_turned_cuff', 492), ('R07_R_palm_fingers', 266), ('R09_seated_drapery', 652)]
+R07_R_turned_cuff [('R07_R_draped_sleeve', 492), ('R09_seated_drapery', 112)]
+R07_L_palm_fingers [('R07_L_draped_sleeve', 260), ('R07_L_thumb', 134), ('R08_unidentified_held_object', 226), ('R09_seated_drapery', 162)]
+R07_L_thumb [('R07_L_palm_fingers', 134)]
+R07_R_palm_fingers [('R07_R_draped_sleeve', 266), ('R07_R_thumb', 98), ('R09_seated_drapery', 171)]
+R07_R_thumb [('R07_R_palm_fingers', 98)]
+R08_unidentified_held_object [('R07_L_palm_fingers', 226)]
+R09_seated_drapery [('R07_L_draped_sleeve', 688), ('R07_L_turned_cuff', 182), ('R07_R_draped_sleeve', 652), ('R07_R_turned_cuff', 112), ('R07_L_palm_fingers', 162), ('R07_R_palm_fingers', 171), ('R06_inner_facing', 451), ('R06_outer_facing', 453)]
+R06_inner_facing [('R09_seated_drapery', 451), ('R06_outer_facing', 81)]
+R06_outer_facing [('R07_L_draped_sleeve', 168), ('R07_L_turned_cuff', 122), ('R09_seated_drapery', 453), ('R06_inner_facing', 81)]
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit

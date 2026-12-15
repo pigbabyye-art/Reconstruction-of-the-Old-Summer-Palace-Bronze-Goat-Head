@@ -1,0 +1,28 @@
+[
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ 0, 0 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0.02, -0.01 ] },
+  { space: 26, clips: [ -0, 0 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0, -0.01 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0.01, -0.01 ] },
+  { space: 26, clips: [ -0.01, -0 ] },
+  { space: 26, clips: [ -0, -0.01 ] },
+  { space: -39, clips: [ -0.01 ] },
+  { space: 62, clips: [] }
+]
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(pages.every(x=>x.space>=0&&x.clips.every(d=>Math.abs(d)<0.5)))
+
+    at /Users/pigbaby/Projects/圆明园羊首/09_精修R2.2/排版/出图.cjs:26:50 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

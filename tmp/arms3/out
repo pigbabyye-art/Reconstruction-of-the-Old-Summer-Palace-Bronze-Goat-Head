@@ -1,0 +1,49 @@
+/Users/pigbaby/Projects/圆明园羊首/tmp/arms3/inspect3.py:35: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new('Grey');scene.world.use_nodes=True
+00:02.584  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/arms3/front.png'
+00:04.047  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/arms3/angle.png'
+00:05.222  render           | Saved: '/Users/pigbaby/Projects/圆明园羊首/tmp/arms3/lateral.png'
+mesh R07_L_draped_sleeve 14210 0 0
+mesh R07_L_turned_cuff 1920 0 0
+mesh R07_R_draped_sleeve 14210 0 0
+mesh R07_R_turned_cuff 1920 0 0
+mesh R07_L_palm 914 0 0
+mesh R07_L_thumb 478 0 0
+mesh R07_L_index 534 0 0
+mesh R07_L_middle 534 0 0
+mesh R07_L_ring 534 0 0
+mesh R07_L_little 478 0 0
+mesh R07_R_palm 914 0 0
+mesh R07_R_thumb 478 0 0
+mesh R07_R_index 478 0 0
+mesh R07_R_middle 478 0 0
+mesh R07_R_ring 478 0 0
+mesh R07_R_little 478 0 0
+mesh R08_unidentified_held_object 914 0 0
+mesh R09_seated_drapery 19362 0 0
+mesh R06_inner_facing 734 0 0
+mesh R06_outer_facing 734 1 0
+bad: [(386, 386), (271, 271), (480, 480)] [(386, 271, 480)]
+R07_L_draped_sleeve [('R07_L_turned_cuff', 456), ('R07_L_palm', 184), ('R09_seated_drapery', 610), ('R06_outer_facing', 90)]
+R07_L_turned_cuff [('R07_L_draped_sleeve', 456), ('R09_seated_drapery', 98), ('R06_outer_facing', 68)]
+R07_R_draped_sleeve [('R07_R_turned_cuff', 462), ('R07_R_palm', 158), ('R09_seated_drapery', 572)]
+R07_R_turned_cuff [('R07_R_draped_sleeve', 462), ('R09_seated_drapery', 86)]
+R07_L_palm [('R07_L_draped_sleeve', 184), ('R07_L_thumb', 96), ('R07_L_index', 66), ('R07_L_middle', 73), ('R07_L_ring', 65), ('R07_L_little', 115), ('R08_unidentified_held_object', 80), ('R09_seated_drapery', 91)]
+R07_L_thumb [('R07_L_palm', 96), ('R07_L_index', 105)]
+R07_L_index [('R07_L_palm', 66), ('R07_L_thumb', 105), ('R07_L_middle', 70), ('R08_unidentified_held_object', 96)]
+R07_L_middle [('R07_L_palm', 73), ('R07_L_index', 70), ('R07_L_ring', 72), ('R08_unidentified_held_object', 69)]
+R07_L_ring [('R07_L_palm', 65), ('R07_L_middle', 72), ('R07_L_little', 68), ('R08_unidentified_held_object', 37)]
+R07_L_little [('R07_L_palm', 115), ('R07_L_ring', 68)]
+R07_R_palm [('R07_R_draped_sleeve', 158), ('R07_R_thumb', 78), ('R07_R_index', 74), ('R07_R_middle', 82), ('R07_R_ring', 71), ('R07_R_little', 72), ('R09_seated_drapery', 80)]
+R07_R_thumb [('R07_R_palm', 78), ('R07_R_index', 52)]
+R07_R_index [('R07_R_palm', 74), ('R07_R_thumb', 52), ('R07_R_middle', 77)]
+R07_R_middle [('R07_R_palm', 82), ('R07_R_index', 77), ('R07_R_ring', 82)]
+R07_R_ring [('R07_R_palm', 71), ('R07_R_middle', 82), ('R07_R_little', 73)]
+R07_R_little [('R07_R_palm', 72), ('R07_R_ring', 73)]
+R08_unidentified_held_object [('R07_L_palm', 80), ('R07_L_index', 96), ('R07_L_middle', 69), ('R07_L_ring', 37)]
+R09_seated_drapery [('R07_L_draped_sleeve', 610), ('R07_L_turned_cuff', 98), ('R07_R_draped_sleeve', 572), ('R07_R_turned_cuff', 86), ('R07_L_palm', 91), ('R07_R_palm', 80), ('R06_inner_facing', 406), ('R06_outer_facing', 388)]
+R06_inner_facing [('R09_seated_drapery', 406), ('R06_outer_facing', 62)]
+R06_outer_facing [('R07_L_draped_sleeve', 90), ('R07_L_turned_cuff', 68), ('R09_seated_drapery', 388), ('R06_inner_facing', 62)]
+Blender 5.2.4 LTS Release Candidate (hash 128c8c1f6a08 built 2026-10-28 01:54:24)
+
+Blender quit
